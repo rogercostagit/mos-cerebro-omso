@@ -29,3 +29,7 @@ Thumbs.db
 
 # Material de terceiros baixado para análise (referências)
 **/_brutos/
+
+# HyperFrames: cópias geradas pelo gerar.mjs e estado local
+Setores/Marketing/Carrosseis/*/animacao/s*/media/
+**/.hyperframes/

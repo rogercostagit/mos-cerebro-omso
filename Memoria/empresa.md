@@ -8,7 +8,7 @@
 - Para quem: pequenas e médias empresas (PMEs) e negócios locais
 - Diferencial: preço fixo mensal, em planos de assinatura
 - Site: omeusite.online
-- Redes (Instagram, YouTube, TikTok, LinkedIn…): ainda não tem; pretende usar Instagram e YouTube (sem perfis criados ainda)
+- Redes (Instagram, YouTube, TikTok, LinkedIn…): Instagram @omeusite.online (criado; nome "Sites por assinatura", bio e foto aprovadas por Roger em 2026-12-07; link na bio pendente, só pelo app). YouTube ainda não existe.
 
 ## Ofertas
 | Oferta | Preço | Para quem | Link |

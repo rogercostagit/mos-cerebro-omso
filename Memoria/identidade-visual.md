@@ -14,11 +14,17 @@
 | Neutro | #E8E5EB (linhas), #EEEEEE e #F5F5F5 (fundos suaves) |
 
 ## Fontes (Google Fonts)
-- Títulos: Albert Sans (arquivos em `Memoria/visual/fonts/`, licença OFL)
-- Corpo: Albert Sans
+> Definido pelo Roger em 2026-12-07 (substitui a Albert Sans nas peças de conteúdo).
+- Fonte única: **Bricolage Grotesque** (arquivo em `Memoria/visual/fonts/`, licença OFL)
+- Peso padrão: **300** (Light) em tudo
+- Títulos: peso **300**; só as palavras de destaque do título em **500**
+- Destaque **500** (Medium) também em: preços, números, selos, botões e eyebrows
+- Títulos: em caixa normal (só a primeira letra e nomes próprios em maiúscula), nunca tudo em maiúscula
+- Eyebrow (tag pequena acima do título): tamanho menor (~18 px num slide de 1080), caixa alta, espaçada, peso 500, roxo
 
 ## Estilo
-- Carrosséis: fundo branco, texto corrido #202020, destaques na cor da marca (roxo #3730A3), fonte Albert Sans
+- Carrosséis: fundo branco, texto corrido #202020, destaques na cor da marca (roxo #3730A3), fonte Bricolage Grotesque 300 / 500
+- Ícones de check (✓) em círculo: o símbolo sempre centralizado no círculo, e o círculo centralizado na altura do card
 - Estilo padrão dos posts (1, 1B, 2 ou um da empresa):
 - Estilos com nome da empresa (nome, regras e um exemplo):
 - Referências de estilo (links ou prints em `Memoria/visual/`):
@@ -26,7 +32,7 @@
 
 ## Estilo de imagem
 > Entra em todo pedido de imagem gerada por IA (Banco de Mídia, Carrossel, thumbnails). Campos vazios são ignorados.
-- Tipo: fotografia natural de ambientes reais de pequenos negócios
+- Tipo: **não realista** (nada de foto realista), mas também não desenho infantil: meio-termo, estilizado e profissional. Roger vai mandar prints de referência; até lá, o estilo exato está pendente. (Antes: fotografia natural, substituída em 2026-12-07.)
 - Luz e cores: luz natural clara, tons neutros e quentes, com toques do roxo da marca
 - Cenário e objetos que combinam: ambientes e objetos de pequenos negócios (balcão, fachada, notebook com site aberto)
 - Pessoas (idade, roupa, jeito): sem pessoas por padrão; quando o pedido for com o Roger (dono), usar as fotos de `Memoria/visual/rosto/`

@@ -1,12 +1,13 @@
 ---
 tipo: carrossel
 status: aprovado
-baseado_em: assunto (sem referência)
+baseado_em: "[[2026-12-07-upsites-case-antes-depois]]"
 motor: figcraft
-formato: estático
-slides_video:
+formato: misto
+slides_video: [2, 3, 4, 5]
 palavra_chave:
 legenda: ver abaixo
+publicado: 2026-12-07 · Instagram https://www.instagram.com/p/Dgqmv1XERwl/
 ---
 
 # Template fixo ou layout: qual plano serve para o seu negócio?
@@ -31,5 +32,12 @@ Qual plano combina com o seu negócio? Com o template fixo (R$ 97/mês) você es
 - Sem número de resultado e sem prazo no texto.
 
 ## Correções
-- 2026-12-07 · slides (6 PNG, estáticos) aprovados pelo Roger.
+- 2026-12-07 · Roger ajustou a capa no FigCraft (gradiente mais escuro, textos brancos) e aprovou a publicação no chat ("pode postar o carrossel").
+- 2026-12-07 · capa: título, subtítulo e "2 PLANOS" em preto (#202020) e sem animação; capa volta a ser PNG estático. Vídeo só nos slides 2–5 (pedido por Roger).
+- 2026-12-07 · slides 1–5 animados (HyperFrames, projeto em `animacao/`, MP4 em `slides/`); slide 6 fica estático. Capa com o gradiente cônico da landing, textos em branco, sem a seta do "2 PLANOS"; só o badge "Site no ar" sobe. Slides 2–3: navegador e balões sobem um a um. Slides 4–5: cards/colunas aparecem um de cada vez (pedido por Roger). Design salvo em `design/template-ou-layout-animado.figcraft` (o `.figcraft` original mudou no disco e não foi sobrescrito).
+- 2026-12-07 · títulos em peso 300, palavras de destaque em 500 (pedido por Roger).
+- 2026-12-07 · títulos em caixa normal, sem maiúsculas (pedido por Roger).
+- 2026-12-07 · fonte trocada para Bricolage Grotesque (300; destaque 500), eyebrow menor (18 px), checks centralizados nos círculos (pedido por Roger).
+- 2026-12-07 · refeito no estilo da referência UpSites (tag, título em caixa alta, navegador com o site, post-its ✓, seta e rodapé), com a marca (branco, roxo, Albert Sans). Fotos realistas removidas. Título novo no slide 5: "QUAL ESCOLHER?".
+- 2026-12-07 · Roger retirou a aprovação dos slides: "ficou muito ruim". Aguardando o que mudar.
 - 2026-12-07 · texto aprovado pelo Roger; nome do plano de R$ 150 = "Layout Adaptado". Imagens: CAPA.jpg (slide 1) e SLIDE05.jpg (slide 5), geradas fora e colocadas em `imagens/`.
