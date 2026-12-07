@@ -1,0 +1,58 @@
+{
+  "empresa": "",
+  "framework": "https://github.com/hubert-roger/agentic-marketing-os",
+  "modulos": [
+    {
+      "id": "nucleo/voz-e-marca",
+      "versao": "0.2.0",
+      "instalado_em": "2026-12-07"
+    },
+    {
+      "id": "nucleo/midia",
+      "versao": "0.3.0",
+      "instalado_em": "2026-12-07"
+    },
+    {
+      "id": "marketing/referencias",
+      "versao": "0.2.0",
+      "instalado_em": "2026-12-07"
+    },
+    {
+      "id": "marketing/criador-carrossel",
+      "versao": "0.8.0",
+      "instalado_em": "2026-12-07"
+    },
+    {
+      "id": "marketing/editor-video",
+      "versao": "0.7.0",
+      "instalado_em": "2026-12-07"
+    },
+    {
+      "id": "marketing/publicacao",
+      "versao": "0.2.0",
+      "instalado_em": "2026-12-07"
+    },
+    {
+      "id": "marketing/replicador",
+      "versao": "0.1.0",
+      "instalado_em": "2026-12-07"
+    },
+    {
+      "id": "nucleo/cerebro",
+      "versao": "0.2.0",
+      "instalado_em": "2026-12-07"
+    }
+  ],
+  "processos": {
+    "Setores/Nucleo/Processos/DEFINIR-VOZ-E-MARCA.md": "69be867106d12d41",
+    "Setores/Nucleo/Processos/GERIR-MIDIA.md": "0774a0992b17e563",
+    "Setores/Marketing/Processos/GARIMPAR-REFERENCIAS.md": "6e68f435e8571264",
+    "Setores/Marketing/Processos/CRIAR-CARROSSEL.md": "80898e1271126c95",
+    "Setores/Marketing/Processos/EDITAR-VIDEO.md": "70e6d85fbf6f422a",
+    "Setores/Marketing/Processos/CRIAR-THUMBNAIL.md": "afb9215963ba8631",
+    "Setores/Marketing/Processos/PUBLICAR.md": "f405997d68a015c5",
+    "Setores/Marketing/Processos/REPLICAR-PECA.md": "dca4bf08c5aa9309",
+    "Setores/Nucleo/Processos/MANTER-O-CEREBRO.md": "b83e641338ec299c",
+    "Setores/Nucleo/Processos/REGISTRAR-APRENDIZADO.md": "5cfb1576835672ec"
+  }
+}

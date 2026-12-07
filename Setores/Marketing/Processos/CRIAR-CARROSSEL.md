@@ -1,0 +1,46 @@
+---
+tipo: processo
+setor: marketing
+dono:
+automacao: parcial
+modulo: marketing/criador-carrossel
+motor_padrao: figcraft         # figcraft | paper | figma | imagem | outro:<nome>
+visual_padrao: identidade      # identidade (estrutura da referência + visual da empresa) | clonar
+animacao: perguntar            # slides em vídeo (MP4): perguntar | nunca | sempre
+motor_animacao: hyperframes    # quem anima os slides em vídeo (vem com o Editor de Vídeo)
+imagens: perguntar             # imagem que não está no banco de mídia: perguntar | gerar | pexels
+---
+
+# Criar carrossel
+
+## Objetivo
+Carrossel pronto para publicar, no tom e na cara da empresa, a partir de algo que já provou funcionar.
+
+## Gatilho
+Referência com `formato_sugerido: carrossel` e `status: aprovado`, link enviado pela pessoa, ou só um assunto (sem referência: a estrutura vem do estilo base).
+
+## Passo a passo
+1. **[IA]** Pegar a referência (imagens em `_brutos/` ou baixar pelo link).
+2. **[IA]** Transcrever slide a slide: texto, hierarquia, posições, fotos, decorativos.
+3. **[IA]** Design system: com `visual_padrao: identidade`, usar cores e fontes de `Memoria/identidade-visual.md` e manter só a estrutura/anatomia; com `clonar`, extrair da referência. **Sem referência**, a estrutura vem dos 8 modelos do estilo base (`docs/ESTILO-BASE.md` do framework). **Identidade vazia**, as cores e a tipografia também vêm de lá, com a fonte e o peso escolhidos pelo tom de voz (tabela do estilo base) e a cor de destaque tirada do assunto.
+4. **[IA]** Escrever o texto novo no tom de voz (tabela slide | original | novo), legenda e CTA. Se o CTA for “comenta X”, sugerir a palavra-chave.
+5. **[Pessoa · aprova o texto]** Antes de montar.
+6. **[IA]** Formato: com `animacao: perguntar`, uma pergunta só, com opções: **estático**, **alguns slides em vídeo** (quais e o que se mexe em cada um) ou **todos em vídeo**. Sugira a resposta pelo histórico (campo `formato` dos últimos carrosséis) e pelos slides que já eram vídeo na referência. Com `nunca` ou `sempre`, siga sem perguntar. Grave `formato` e `slides_video` no arquivo do carrossel.
+7. **[IA]** Imagens: para cada slide que pede imagem (foto, objeto, ilustração, fundo), primeiro procurar no banco de mídia (`cerebro/Midia/`). Não tem: com `imagens: perguntar`, uma pergunta só para todos os slides, sugerindo por slide **banco de fotos** (Pexels, grátis, foto real genérica), **gerar com IA** (específica da empresa) ou **gerar com o rosto** da pessoa. A imagem sai **sem texto**, no formato do espaço do slide, e entra no banco aguardando aprovação; depois vai para `imagens/` na pasta do carrossel. Sem o Banco de Mídia instalado: reaproveitar, usar as da empresa ou gerar com a skill image-gen.
+8. **[IA]** Montar no motor, revisar slide a slide e exportar PNG 1080×1350 de **todos** os slides, inclusive os que vão virar vídeo (o PNG é a capa e o último quadro do vídeo).
+9. **[IA]** Slides em vídeo: animar no `motor_animacao` a partir do slide montado e renderizar MP4 1080×1350 com o mesmo nome do PNG, em `slides/`. O projeto da animação fica em `animacao/`, na pasta do carrossel.
+10. **[Pessoa · aprova os slides]** `status: aprovado` (ou `corrigir`).
+11. **[IA]** Se tiver palavra-chave: criar/atualizar `Setores/Marketing/Iscas/<palavra>.md` para o Direct/Isca.
+12. **[IA]** Se a escolha de formato se repetiu nos últimos 3 carrosséis e o cabeçalho ainda diz `perguntar`, proponha fixar o padrão (`nunca` ou `sempre`) aqui no cabeçalho. Só mude com o ok.
+
+## Aprovações
+Passos 5 e 10.
+
+## Onde pode dar errado
+- Texto que copia a referência em vez de adaptar.
+- Dado inventado para preencher slide.
+- Imagem grande travando o Paper (reduzir para ~1080 px).
+- Vídeo salvo fora da pasta do carrossel (ex.: `~/mos-videos/`): a publicação e o painel não acham. MP4 sempre em `slides/`.
+- Vídeo cujo último quadro não bate com o PNG: quem vê a capa estranha a troca.
+
+## Aprendizados
