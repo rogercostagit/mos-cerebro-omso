@@ -8,6 +8,7 @@ formato: misto
 slides_video: [2, 3, 4, 5, 6]
 palavra_chave:
 legenda: ver abaixo
+publicado: 2026-12-11 · Instagram https://www.instagram.com/p/Dg0oTvwEY-8/
 ---
 
 # Seu site no ar, sem complicação
