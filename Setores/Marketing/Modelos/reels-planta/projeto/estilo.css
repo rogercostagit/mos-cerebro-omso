@@ -1,0 +1,102 @@
+@font-face{font-family:"Albert Sans";src:url("fonts/AlbertSans.ttf") format("truetype");font-weight:100 900}
+@font-face{font-family:"Fraunces";src:url("fonts/Fraunces-Italic.ttf") format("truetype");font-weight:100 900;font-style:italic}
+@font-face{font-family:"Fraunces";src:url("fonts/Fraunces.ttf") format("truetype");font-weight:100 900;font-style:normal}
+@font-face{font-family:"Plex Mono";src:url("fonts/IBMPlexMono-Regular.ttf") format("truetype");font-weight:400}
+@font-face{font-family:"Plex Mono";src:url("fonts/IBMPlexMono-Medium.ttf") format("truetype");font-weight:500}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#08172E}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:"Albert Sans",sans-serif;font-weight:300}
+.mono{font-family:"Plex Mono",monospace;font-weight:400}
+.fr{font-family:"Fraunces",serif;font-style:italic;font-weight:300}
+
+/* pranchas: planta técnica */
+.cena{position:absolute;inset:0;visibility:hidden;overflow:hidden;background:#0A1F3D;color:#F4F7FB;--k:#1295FB;--linha:rgba(255,255,255,.22);--sub:rgba(244,247,251,.6)}
+.grade{position:absolute;inset:0}
+.grade .g1{stroke:rgba(255,255,255,.045);stroke-width:1}
+.grade .g2{stroke:rgba(255,255,255,.10);stroke-width:1.2}
+.vinheta{position:absolute;inset:0;background:radial-gradient(ellipse 85% 75% at 50% 45%,transparent 45%,rgba(3,10,24,.75) 100%)}
+.marca{position:absolute;right:40px;bottom:330px;font-family:"Fraunces",serif;font-style:italic;font-weight:300;font-size:420px;line-height:1;opacity:.06;letter-spacing:-10px}
+.miolo{position:absolute;inset:0}
+
+/* cabeçalho: prancha e cota; a régua de progresso embaixo */
+.hd{position:absolute;left:70px;right:70px;top:150px;height:70px}
+.hd .cap{position:absolute;left:0;bottom:18px;font-size:30px;color:var(--sub)}
+.hd .cap b{font-weight:400;color:#fff}
+.hd .lin{position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--linha)}
+.hd .lin em{position:absolute;left:0;top:-10px;width:2px;height:22px;background:var(--linha)}
+.hd .lin em.d{left:auto;right:0}
+.hd .lin i{position:absolute;left:0;top:-1px;height:4px;width:0;background:var(--k);border-radius:2px;box-shadow:0 0 14px rgba(18,149,251,.7)}
+.hd .st{position:absolute;right:0;bottom:18px;width:520px;height:40px;text-align:right}
+.hd .st small{position:absolute;right:0;top:-26px;font-size:18px;letter-spacing:3px;color:var(--sub)}
+.hd .st span{position:absolute;right:0;top:0;white-space:nowrap;font-size:30px;color:var(--k);font-weight:500}
+
+/* selo técnico no pé da prancha */
+.selo{position:absolute;left:70px;right:70px;top:1540px;display:flex;border:1.5px solid rgba(255,255,255,.35);font-size:22px;color:rgba(255,255,255,.75)}
+.selo div{padding:10px 16px;border-right:1.5px solid rgba(255,255,255,.35);white-space:nowrap}
+.selo div.r{flex:1;border-right:none}
+.selo small{display:block;font-size:15px;letter-spacing:2px;color:rgba(255,255,255,.4);margin-bottom:2px}
+
+/* frase que se monta no tempo da fala */
+.tit{position:absolute;left:70px;right:70px;top:270px;height:300px}
+.tb{position:absolute;left:0;right:0;top:0;visibility:hidden;font-size:74px;line-height:1.1;letter-spacing:-1.5px}
+.tb .w{display:inline-block;margin-right:.24em}
+.tb .w.k{font-family:"Fraunces",serif;font-style:italic;font-weight:300;color:var(--k);letter-spacing:-1px}
+
+/* traço */
+.o{position:absolute}
+.dw{display:block;overflow:visible}
+.traco{fill:none;stroke:#fff;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.traco.az{stroke:#1295FB;stroke-width:6}
+.traco.br{stroke:#fff}
+text.mono{font-family:"Plex Mono",monospace}
+text.bri{font-family:"Albert Sans",sans-serif;font-weight:300}
+
+/* cota */
+.cota{margin:0 auto;width:max-content;background:#0A1F3D;padding:2px 18px;font-size:38px;color:#fff;font-weight:500}
+
+/* etiquetas */
+.tag{position:absolute;font-size:20px;background:#1295FB;color:#fff;border-radius:8px;padding:4px 10px}
+.chip{display:inline-block;border:2px solid #fff;border-radius:40px;padding:8px 24px;font-size:28px;color:#fff;background:#0A1F3D}
+.chip.grande{font-size:44px;padding:14px 36px}
+.rot{font-size:28px;color:rgba(255,255,255,.75);text-align:center}
+.interroga{font-family:"Fraunces",serif;font-style:italic;font-weight:300;font-size:260px;line-height:1;color:#1295FB;text-align:center}
+
+/* marcas em caixa de traço */
+.mf{display:flex;align-items:center;gap:22px}
+.mf .lg{width:80px;height:80px;border:2px solid #fff;border-radius:18px;padding:10px;background:#0A1F3D}
+.mf .lg img{width:100%;height:100%;object-fit:contain}
+.mf b{display:block;font-weight:300;font-size:44px}
+.mf .mono{font-size:22px;color:rgba(255,255,255,.65)}
+.marcabox,.marca2{display:flex;align-items:center;gap:28px}
+.marcabox .lg,.marca2 .lg{flex:none;width:150px;height:150px;border:3px solid #fff;border-radius:26px;padding:32px;background:#0A1F3D}
+.marcabox span{font-size:64px;letter-spacing:-1px}
+.marca2 .lg{width:170px;height:170px;padding:36px}
+.marca2 span{font-size:48px;letter-spacing:-1px}
+
+/* barra de endereço grande */
+.url{font-size:24px;line-height:36px}
+.az{color:#1295FB}
+.barra{display:flex;align-items:center;gap:6px;border:3px solid #fff;border-radius:70px;padding:26px 40px;font-size:48px;background:#0A1F3D}
+.car{display:block;width:4px;height:52px;background:#1295FB;margin-left:4px}
+
+/* balões, no ar, passos */
+.bals{display:flex;flex-direction:column;gap:26px}
+.bal{align-self:flex-start;border:2.5px solid #fff;border-radius:30px 30px 30px 6px;padding:22px 30px;font-size:32px;min-height:88px;background:#0A1F3D}
+.noar{display:inline-flex;align-items:center;gap:14px;border:2.5px solid #22C55E;color:#22C55E;border-radius:40px;padding:10px 28px;font-size:34px;background:#0A1F3D}
+.noar i{width:18px;height:18px;border-radius:50%;background:#22C55E;box-shadow:0 0 14px #22C55E}
+.passos{display:flex;gap:24px}
+.ps{flex:1;display:flex;align-items:center;gap:18px;border:2.5px solid #fff;border-radius:22px;padding:18px 22px;background:#0A1F3D}
+.ps b{flex:none;width:60px;height:60px;border-radius:50%;background:#1295FB;color:#fff;font-weight:400;font-size:34px;display:flex;align-items:center;justify-content:center}
+.ps .mono{font-size:28px}
+
+/* CTA */
+.cbox{display:flex;align-items:center;gap:20px;border:3px solid #fff;border-radius:70px;padding:14px;background:#0A1F3D}
+.cbox img,.dm img{width:76px;height:76px;border-radius:50%;object-fit:cover;filter:grayscale(1)}
+.cbox .txt{flex:1;font-size:50px;display:flex;align-items:center}
+.cbox .pub{border-radius:40px;padding:14px 30px;font-size:30px;border:2px solid rgba(255,255,255,.4);color:rgba(255,255,255,.6)}
+.dm{border:3px solid #fff;border-radius:34px;padding:30px;background:#0A1F3D}
+.dm .cab{display:flex;align-items:center;gap:20px;padding-bottom:22px;border-bottom:1.5px solid rgba(255,255,255,.3)}
+.dm .cab b{display:block;font-weight:400;font-size:38px}
+.dm .cab .mono{font-size:22px;color:rgba(255,255,255,.6)}
+.dm .msg{margin-top:26px;align-self:flex-start;background:#1295FB;color:#fff;border-radius:30px 30px 30px 6px;padding:24px 32px;font-size:40px;line-height:1.35;display:inline-block}
+.dm .link{font-size:30px;text-decoration:underline;text-underline-offset:6px}

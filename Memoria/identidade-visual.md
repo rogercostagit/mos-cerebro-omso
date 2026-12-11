@@ -14,8 +14,9 @@
 | Neutro | #E8E5EB (linhas), #EEEEEE e #F5F5F5 (fundos suaves) |
 
 ## Fontes (Google Fonts)
-> Definido pelo Roger em 2026-12-07 (substitui a Albert Sans nas peças de conteúdo).
-- Fonte única: **Bricolage Grotesque** (arquivo em `Memoria/visual/fonts/`, licença OFL)
+> Definido pelo Roger em 2026-12-11: **Albert Sans** em toda a marca (volta a substituir a Bricolage Grotesque, que valeu de 2026-12-07 a 2026-12-11).
+- Fonte única: **Albert Sans** (arquivo em `Memoria/visual/fonts/AlbertSans.ttf`, licença OFL)
+- Nos estilos escuros (estilo 1, Reels), a palavra de destaque do título pode ir em **Fraunces itálico 300**
 - Peso padrão: **300** (Light) em tudo
 - Títulos: peso **300**; só as palavras de destaque do título em **500**
 - Destaque **500** (Medium) também em: preços, números, selos, botões e eyebrows
@@ -23,7 +24,7 @@
 - Eyebrow (tag pequena acima do título): tamanho menor (~18 px num slide de 1080), caixa alta, espaçada, peso 500, roxo
 
 ## Estilo
-- Carrosséis: fundo branco, texto corrido #202020, destaques na cor da marca (roxo #3730A3), fonte Bricolage Grotesque 300 / 500
+- Carrosséis: fundo branco, texto corrido #202020, destaques na cor da marca (roxo #3730A3), fonte Albert Sans 300 / 500
 - Ícones de check (✓) em círculo: o símbolo sempre centralizado no círculo, e o círculo centralizado na altura do card
 - Estilo padrão dos posts (1, 1B, 2 ou um da empresa):
 - Estilos com nome da empresa (nome, regras e um exemplo):
