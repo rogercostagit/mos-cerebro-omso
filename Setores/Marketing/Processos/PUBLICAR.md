@@ -4,8 +4,8 @@ setor: marketing
 dono:
 automacao: parcial
 modulo: marketing/publicacao
-horarios:                       # preenchido na instalação, ex.: { seg: "19:00", qua: "12:00" }
-frequencia:                     # ex.: { carrossel: 3, reels: 2 } por semana
+horarios: { ter: "12:00", qui: "19:00", sab: "10:00" }   # PROVISÓRIOS: trocar pelos "períodos mais ativos" do Instagram
+frequencia: { total: 3, carrossel: 2, reels: 1 }          # por semana (definido por Roger em 2026-12-11)
 ---
 
 # Publicar
