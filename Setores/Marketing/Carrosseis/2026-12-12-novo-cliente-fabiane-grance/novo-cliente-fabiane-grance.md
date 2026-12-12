@@ -36,4 +36,5 @@ Mais um negócio no ar. A Fabiane Grance, maquiadora e especialista em sobrancel
 - No celular, o logo do site aparece claro porque estava entrando na animação; se incomodar, recapturo.
 
 ## Correções
+- 2026-12-12 · Roger pausou: deixar como está por enquanto (ajustes depois).
 - 2026-12-12 · capa aprovada; borda do ponto verde piscando, rodapé centralizado, slides 2 e 3 com o site e CTA final (pedido por Roger).
