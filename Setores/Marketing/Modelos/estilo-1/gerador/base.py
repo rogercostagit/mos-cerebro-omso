@@ -373,7 +373,7 @@ def render(S, pasta):
 
 # Animação do estilo 1: capa e slide 2 parados; do 3 em diante, 6 s com as caixas subindo uma por vez e o que tem dentro
 # entrando em seguida; os quadradinhos das caixas piscam o vídeo todo; título, texto, cabeçalho e ícones 3D não se mexem.
-# ANIM = {'03': {'<id do grupo G>': ('sobe'|'esq'|'pop'|'aparece'|'abre'|'escreve'|'chega'|'zoom'|'carrega', início, duração)}}
+# ANIM = {'03': {'<id do grupo G>': ('pulsa'|'sobe'|'esq'|'pop'|'aparece'|'abre'|'escreve'|'chega'|'zoom'|'carrega', início, duração)}}
 # 'carrega': barra de carregamento que enche e some (no PNG ela fica com opacity="0").
 DUR = 6
 _JS = """
@@ -392,6 +392,8 @@ for (const [id, [a, t, d]] of Object.entries(%ANIM%)) {
   else if (a === 'abre') tl.from(el, { scaleX: 0, transformOrigin: '0% 50%', duration: d, ease: 'power2.inOut' }, t);
   else if (a === 'escreve') tl.from(el, { clipPath: 'inset(0 100% 0 0)', duration: d, ease: 'none' }, t);
   else if (a === 'chega') tl.from(el, { opacity: 0, x: 140, y: 110, duration: d, ease: 'power3.out' }, t);
+  else if (a === 'pulsa') { const n = 2 * Math.floor((DUR - t) / (2 * d));  // ida e volta, termina no estado do PNG
+                            tl.to(el, { opacity: 0.25, scale: 1.5, transformOrigin: C, duration: d, yoyo: true, repeat: n - 1, ease: 'sine.inOut' }, t); }
   else if (a === 'zoom') tl.from(el, { opacity: 0, scale: 1.08, transformOrigin: C, duration: d, ease: 'power2.out' }, t);
   else if (a === 'carrega') { tl.set(el, { opacity: 1, scaleX: 0, transformOrigin: '0% 50%' }, 0);
                               tl.to(el, { scaleX: 1, duration: d, ease: 'power2.inOut' }, t); tl.to(el, { opacity: 0, duration: 0.3 }, t + d); }

@@ -11,7 +11,7 @@ status: aguardando-aprovacao
 | Estilo | Nome | Em uma frase | Onde está |
 |---|---|---|---|
 | **padrão** | Branco da marca | Fundo branco, texto #202020, Albert Sans 300/500, roxo #3730A3 (o do carrossel “Template fixo ou layout adaptado?”). | [[identidade-visual]] |
-| **2** | Novo cliente | Capa escura (do estilo 1) com selo "Novo cliente no ar", site real do cliente no navegador e no celular e "<cliente> agora está no ar." | [[estilo-2]] |
+| **case-01** | Novo cliente | Capa escura com selo "Novo cliente no ar" (borda do ponto verde piscando), site do cliente no navegador e no celular, 2 slides com seções do site e CTA "O próximo projeto pode ser o seu." | [[case-01]] |
 | **1** | Blocos | Fundo escuro em blocos, título com destaque em Fraunces itálico, caixas de vidro com quadradinhos e ícones 3D em vidro; do slide 3 em diante vira vídeo. | [[estilo-1]] |
 
 ## Reels
