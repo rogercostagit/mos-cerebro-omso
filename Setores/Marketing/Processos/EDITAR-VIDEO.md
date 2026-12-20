@@ -47,3 +47,4 @@ Passos 5 e 7.
 - 2026-12-20 · Roger · Cena que fecha um raciocínio (último check, preço) fica mais tempo na tela: inserir pausa na voz (~1,3 s) antes da próxima cena.
 - 2026-12-20 · Roger · Cards deixam espaço embaixo (não grudar no rodapé): subir o bloco inteiro quando o último elemento passa de ~y 1600.
 - 2026-12-20 · Roger · Logo da marca em cena com ícones de vidro vai no mesmo vidro, para não destoar.
+- 2026-12-20 · Roger (capa do Reels) · Ícones em grupo ficam juntos e centralizados (gap ~44 px), não espalhados de ponta a ponta; frase de fecho da capa sem caixa, em branco, só a palavra de destaque na cor da marca.
