@@ -38,3 +38,12 @@ Passos 5 e 7.
 - Render enchendo o disco (renders antigos: apagar só com ok).
 
 ## Aprendizados
+- 2026-12-20 · Roger (Reels site por assinatura) · Cabeçalho do estilo sistema: o status fica na mesma altura do capítulo (os dois acima da barra de progresso), com "status" pequeno logo em cima; nunca em cima da linha.
+- 2026-12-20 · Roger · Transição de pixels mais lenta e suave (~0,6 s para cobrir e ~0,6 s para revelar, com fade).
+- 2026-12-20 · Roger · Objetos sempre centralizados na tela; ícone ou balão de apoio entra na frente do objeto principal, não ao lado.
+- 2026-12-20 · Roger · Texto com fundo (balão, pílula, carimbo) tem largura do conteúdo (fit-content), nunca largura fixa.
+- 2026-12-20 · Roger · Carimbos retos (sem rotação) e centralizados embaixo da caixa a que se referem.
+- 2026-12-20 · Roger · Rótulos e linhas de cards começam com maiúscula (Criação, Ajustes, Entrega, Mensalidade, Taxa…); valores concretos no lugar de "R$ ·····".
+- 2026-12-20 · Roger · Cena que fecha um raciocínio (último check, preço) fica mais tempo na tela: inserir pausa na voz (~1,3 s) antes da próxima cena.
+- 2026-12-20 · Roger · Cards deixam espaço embaixo (não grudar no rodapé): subir o bloco inteiro quando o último elemento passa de ~y 1600.
+- 2026-12-20 · Roger · Logo da marca em cena com ícones de vidro vai no mesmo vidro, para não destoar.

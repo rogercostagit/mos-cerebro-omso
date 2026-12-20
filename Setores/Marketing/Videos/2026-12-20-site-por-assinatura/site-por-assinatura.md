@@ -3,7 +3,7 @@ tipo: video
 status: aguardando-aprovacao
 formato: reels
 bruto: "C:/Users/Roger Costa/Documents/Gravações de som/Gravando (27).m4a"
-render: "C:/Users/Roger Costa/mos-videos/reels-site-assinatura/renders/v1.mp4"
+render: "C:/Users/Roger Costa/mos-videos/reels-site-assinatura/renders/v2.mp4"
 thumbnail: ""
 legenda: sim                       # a frase do alto, palavra por palavra (padrão do estilo sistema)
 palavra_chave: ""
@@ -48,3 +48,8 @@ Som: trilha baixa (−30 LUFS), efeitos secos na troca de pixels, nos carimbos, 
 ## Notas da edição (v1)
 - Na cena 6, as fotos do painel são do próprio site da Fabiane (`hero.jpg` → `make-e-penteado.jpg`).
 - Prints dos sites tirados do `public/` de cada um (Fabiane no navegador da cena 4).
+
+## v2 (2026-12-20, ajustes do Roger)
+- Cabeçalho alinhado, transição de pixels mais lenta, celular no centro, balão no tamanho do texto, seta e X centralizados.
+- Criação R$ 3.000; maiúsculas nos rótulos; chave "anual" em roxo; carimbos retos e centralizados; logo em vidro na cena 9.
+- Pausas de 1,3 s depois de "inclusos" e de "por dia" (cenas 5 e 7 ficam mais na tela). Vídeo: 61,2 s.
