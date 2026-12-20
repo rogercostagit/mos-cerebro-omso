@@ -1,10 +1,10 @@
 ---
 tipo: video
-status: aguardando-aprovacao
+status: aprovado                   # Roger no chat, 2026-12-20: "Aprovado"
 formato: reels
 bruto: "C:/Users/Roger Costa/Documents/Gravações de som/Gravando (27).m4a"
-render: "C:/Users/Roger Costa/mos-videos/reels-site-assinatura/renders/v3.mp4"
-thumbnail: ""
+render: "site-por-assinatura.mp4"   # nesta pasta, fora do git
+thumbnail: "capa.png"
 legenda: sim                       # a frase do alto, palavra por palavra (padrão do estilo sistema)
 palavra_chave: ""
 baseado_em: "[[reels-sistema]]"
@@ -43,7 +43,7 @@ Som: trilha baixa (−30 LUFS), efeitos secos na troca de pixels, nos carimbos, 
 
 ## Aprovação
 - [x] Plano aprovado pelo Roger (2026-12-20, "Pode montar")
-- [ ] Vídeo aprovado pelo Roger
+- [x] Vídeo aprovado pelo Roger (2026-12-20, v3)
 
 ## Notas da edição (v1)
 - Na cena 6, as fotos do painel são do próprio site da Fabiane (`hero.jpg` → `make-e-penteado.jpg`).
@@ -56,3 +56,13 @@ Som: trilha baixa (−30 LUFS), efeitos secos na troca de pixels, nos carimbos, 
 
 ## v3 (2026-12-20)
 - Cena 8: no clique em "anual", o R$ 197 sobe e some, e o R$ 0 verde (58 px) entra no lugar (sem risco).
+
+## Capa
+`capa.png`: fundo escuro de pixels, "Seu site no ar por *R$ 97* por mês", ícones de vidro (site no ar, hospedagem, suporte) e o carimbo "Instalação grátis no anual", tudo no meio 3:4.
+
+## Sugestão de legenda do post (vai para o /publicar)
+Seu cliente procurou sua empresa no Google e achou o concorrente?
+Com o site por assinatura da omeusite.online, a gente coloca seu site no ar em até 48 horas, com hospedagem e suporte inclusos.
+R$ 97 por mês. Instalação de R$ 197, uma vez só, e grátis no plano anual.
+Você cuida do negócio. A gente cuida do seu site.
+Conheça os planos no link da bio.
