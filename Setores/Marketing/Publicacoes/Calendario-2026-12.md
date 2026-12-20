@@ -15,6 +15,12 @@ Frequência: 3 posts por semana (2 carrosséis + 1 Reels), definida por Roger em
 | qui 17/12 | 19:00 | Instagram | Reels (abas) "O que vem na assinatura" | nenhuma | a criar |
 | sáb 19/12 | 10:00 | Instagram | Carrossel case antes e depois de cliente | nenhuma | a criar; falta site antigo e autorização da cliente |
 
+## Semana 20 a 26/12
+
+| Dia | Hora | Rede | Peça | Isca | Situação |
+|---|---|---|---|---|---|
+| dom 20/12 | 08:00 | Instagram | Reels "Site por assinatura" ([[2026-12-20-reels-site-por-assinatura]]) | nenhuma | agendado |
+
 ## Já publicados
 - 2026-12-07 · Carrossel "Template fixo ou layout adaptado?" · https://www.instagram.com/p/Dgqmv1XERwl/
 - 2026-12-11 · Carrossel "Seu site no ar, sem complicação" · https://www.instagram.com/p/Dg0oTvwEY-8/
