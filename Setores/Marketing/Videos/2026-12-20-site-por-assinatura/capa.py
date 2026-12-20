@@ -1,5 +1,5 @@
 """Capa do Reels "site por assinatura" (1080x1920), sem depender da pasta de trabalho do vídeo.
-Fundo escuro de pixels, título com destaque em Fraunces, 3 ícones de vidro juntos no centro e a frase final sem caixa.
+Fundo escuro de pixels, título com destaque em Fraunces, navegador com o site da Fabiane, 3 ícones de vidro juntos no centro e a frase final sem caixa.
 Uso: py -3 capa.py  ->  capa.png (nesta pasta)"""
 import os, random, subprocess, sys
 AQUI = os.path.dirname(os.path.abspath(__file__))
@@ -21,7 +21,7 @@ def vidro(nome, tam):
             f'{e1.vidro(nome, 100, 104, 120, GLOW)}</svg></div>')
 
 
-icones = ''.join(f'<div class="it">{vidro(ic, 210)}<span>{nm}</span></div>'
+icones = ''.join(f'<div class="it">{vidro(ic, 150)}<span>{nm}</span></div>'
                  for ic, nm in [('globe', 'Site no ar'), ('server', 'Hospedagem'), ('headset', 'Suporte')])
 CSS = f'''
 @font-face{{font-family:"Albert Sans";src:url("file:///{FONTS}/AlbertSans.ttf");font-weight:100 900}}
@@ -40,17 +40,24 @@ body{{width:1080px;height:1920px;overflow:hidden;background:#0E0E0E;color:#F4F4F
 .hd b{{position:absolute;right:0;bottom:16px;font-size:30px;line-height:1;font-weight:500;color:{GLOW}}}
 .hd i{{position:absolute;left:0;right:0;bottom:0;height:4px;border-radius:2px;background:{GLOW}}}
 .tit{{position:absolute;left:70px;right:70px;top:420px;font-size:110px;line-height:1.04;letter-spacing:-2px}}
-.ics{{position:absolute;left:0;right:0;top:900px;display:flex;justify-content:center;gap:44px}}
+.ics{{position:absolute;left:0;right:0;top:1345px;display:flex;justify-content:center;gap:56px}}
 .it{{display:flex;flex-direction:column;align-items:center;gap:18px}}
-.it span{{font-size:34px;color:#C9C9C9}}
+.it span{{font-size:30px;color:#C9C9C9}}
 .gl{{position:relative;border-radius:28%;background:radial-gradient(120% 120% at 30% 20%,#232323,#0C0C0C 70%);box-shadow:0 18px 40px rgba(0,0,0,.35),inset 0 0 0 2px rgba(255,255,255,.06);overflow:hidden}}
 .gl svg{{position:absolute;inset:0}}
-.fim{{position:absolute;left:0;right:0;top:1340px;text-align:center;font-size:66px;letter-spacing:-.5px;color:#fff}}
+.fim{{position:absolute;left:0;right:0;top:1580px;text-align:center;font-size:60px;letter-spacing:-.5px;color:#fff}}
+.nav{{position:absolute;left:100px;width:880px;top:705px;border-radius:24px;overflow:hidden;background:#1C1C1C;border:2px solid #2C2C2C;box-shadow:0 30px 70px rgba(0,0,0,.6),0 0 90px rgba(165,180,252,.12)}}
+.nav .bar{{height:52px;display:flex;align-items:center;gap:10px;padding:0 20px}}
+.nav .bar i{{width:14px;height:14px;border-radius:50%;background:#3A3A3A}}
+.nav .url{{margin-left:22px;flex:1;max-width:440px;background:#2A2A2A;border-radius:16px;padding:6px 18px;font-size:20px;color:#9A9A9A}}
+.nav img{{display:block;width:100%}}
 '''
 html = (f'<!doctype html><html><head><meta charset="UTF-8"/><style>{CSS}</style></head><body>'
         f'<svg class="pix" viewBox="0 0 1080 1920" width="1080" height="1920">{pix}</svg><div class="vin"></div>'
         '<div class="hd"><div class="cap mono">// site por assinatura</div><small class="mono">status</small><b class="mono">@omeusite.online</b><i></i></div>'
         '<div class="tit">Seu site no ar por <span class="fr">R$ 97</span> por mês</div>'
+        '<div class="nav"><div class="bar"><i></i><i></i><i></i><span class="url mono">fabianegrance.com.br</span></div>'
+        f'<img src="file:///{os.path.join(AQUI, "imagens", "fabiane-hero.jpg").replace(os.sep, "/")}"/></div>'
         f'<div class="ics">{icones}</div>'
         '<div class="fim">Instalação <span class="fr">grátis</span> no anual</div>'
         '</body></html>')
