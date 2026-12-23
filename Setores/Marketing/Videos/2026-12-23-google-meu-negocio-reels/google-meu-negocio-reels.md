@@ -1,0 +1,34 @@
+---
+tipo: video
+status: aguardando-aprovacao
+formato: reels
+legenda: sim
+palavra_chave: "MAPS"
+baseado_em: "artigo do blog: google-meu-negocio-como-aparecer-no-maps-da-sua-cidade"
+---
+
+# Reels: apareça no Maps da sua cidade
+
+Estilo [[reels-sistema]], só voz, ~40 s. Status no cabeçalho: `#01 / 08`, `#02 / 08`, `#03 / 08`.
+
+| # | Tempo | Capítulo | Narração | Destaque | Na tela |
+|---|---|---|---|---|---|
+| 1 | 0–5 s | `// o problema` | Procuraram o que você vende no Google Maps. Apareceram três empresas. A sua está lá? | A sua | Busca no mapa com 3 resultados, um lugar vazio "Sua empresa?" |
+| 2 | 5–13 s | `// nome` | Um: no nome do perfil, só o nome. Colocar cidade ou slogan junto pode suspender o perfil. | só o nome | Nome lotado de palavras, riscado, fica só o nome |
+| 3 | 13–21 s | `// categoria` | Dois: escolha a categoria mais específica. Se você tem uma pizzaria, marque pizzaria, não restaurante. | específica | "Restaurante" apagado, "Pizzaria" acende |
+| 4 | 21–30 s | `// avaliações` | Três: peça avaliação logo depois do atendimento, com o link do perfil. Sem brinde em troca. | avaliação | Mensagem com link, estrelas enchendo |
+| 5 | 30–40 s | `// e o resto` | Falta verificar o perfil, escolher as fotos e montar a rotina do mês. Está tudo no guia, com um checklist que dá nota para o seu perfil. Comenta MAPS que a gente te manda. | checklist | Itens borrados, checklist com nota "?", balão "MAPS" |
+
+## Legenda
+Sua empresa aparece quando procuram por você no Google Maps?
+
+Aqui estão 3 ajustes no Perfil da Empresa no Google, o antigo Google Meu Negócio.
+
+Comenta MAPS que a gente te manda o guia completo, com o checklist para dar uma nota ao seu perfil.
+
+#googlemeunegocio #googlemaps #pequenasempresas #negociolocal #presencaonline
+
+## Antes de publicar
+- [ ] Roteiro aprovado
+- [ ] Voz gravada
+- [ ] Responder cada "MAPS" no direct com https://omeusite.online/blog/google-meu-negocio-como-aparecer-no-maps-da-sua-cidade
