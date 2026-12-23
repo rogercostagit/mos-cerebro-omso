@@ -30,6 +30,10 @@ Terceira peça da série do blog. Entrega 2 dos 6 temas do artigo (onde pôr o b
 - Uma linha roxa fina atravessa os 7 slides e liga uma cena à outra ao arrastar.
 - Objetos 3D em vidro fosco novos (Gemini). Animado: só o objeto; topo, título e subtítulo parados.
 
+Acrescentado na montagem (falta o ok do Roger): respostas da conversa no slide 5 (do exemplo do artigo, encurtadas), textos do site fictício no slide 3 e "Salve este post para usar depois." no slide 6.
+
+Montagem: `design/gerar.py` (slides e animação), `design/previa.sh` (PNG), `design/render.sh` (MP4). Objetos do Gemini em `imagens/`, recortados por `design/recorta.py`.
+
 ## Legenda
 O cliente entrou no seu site, gostou do serviço e não chamou?
 
@@ -40,7 +44,7 @@ Comenta WHATS que a gente te manda o guia completo, com o gerador de link e o ch
 #whatsappbusiness #sitesprofissionais #pequenasempresas #negociolocal #atendimentoaocliente
 
 ## Antes de publicar
-- [ ] Texto aprovado
+- [x] Texto e direção visual aprovados (Roger no chat, 2026-12-23: "Aprovo, pode montar")
 - [ ] Slides aprovados
 - [ ] Responder cada "WHATS" no direct com https://omeusite.online/blog/whatsapp-no-site-como-transformar-visitas-em-conversas
 
