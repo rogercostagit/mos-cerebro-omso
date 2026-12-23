@@ -48,3 +48,4 @@ Passos 5 e 7.
 - 2026-12-20 · Roger · Cards deixam espaço embaixo (não grudar no rodapé): subir o bloco inteiro quando o último elemento passa de ~y 1600.
 - 2026-12-20 · Roger · Logo da marca em cena com ícones de vidro vai no mesmo vidro, para não destoar.
 - 2026-12-20 · Roger (capa do Reels) · Ícones em grupo ficam juntos e centralizados (gap ~44 px), não espalhados de ponta a ponta; frase de fecho da capa sem caixa, em branco, só a palavra de destaque na cor da marca.
+- 2026-12-23 · Roger (Reels Google Maps, aprovado na v1) · Variação clara do estilo sistema: fundo branco em todas as cenas, texto preto, tudo em Albert Sans, roxo #3730A3 só em pontos estratégicos, ícones 3D em vidro fosco (Gemini). Foto real só quando o assunto pedir (fachada, loja).

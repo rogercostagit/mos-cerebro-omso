@@ -1,6 +1,6 @@
 ---
 tipo: video
-status: aguardando-aprovacao   # roteiro aprovado; falta aprovar o vídeo
+status: aprovado   # Roger no chat, 2026-12-23: "Aprovo o vídeo"
 formato: reels
 legenda: sim
 bruto: "C:/Users/Roger Costa/Documents/Gravações de som/Gravando (37).m4a"
@@ -34,7 +34,7 @@ Comenta MAPS que a gente te manda o guia completo, com o checklist para dar uma 
 ## Antes de publicar
 - [x] Roteiro aprovado (Roger no chat, 2026-12-23)
 - [x] Voz gravada (2026-12-23)
-- [ ] Vídeo aprovado pelo Roger
+- [x] Vídeo aprovado pelo Roger (2026-12-23, v1)
 - [ ] Responder cada "MAPS" no direct com https://omeusite.online/blog/google-meu-negocio-como-aparecer-no-maps-da-sua-cidade
 
 ## Edição (v1, 2026-12-23)
