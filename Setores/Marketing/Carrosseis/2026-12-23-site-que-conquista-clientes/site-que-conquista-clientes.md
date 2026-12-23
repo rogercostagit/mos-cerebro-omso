@@ -8,7 +8,7 @@ formato: video
 slides_video: [1, 2, 3, 4, 5, 6]
 palavra_chave: "SITE"
 legenda: ver abaixo
-publicado:
+publicado: 2026-12-23
 ---
 
 # Seu site é bonito, mas ninguém chama?
@@ -40,6 +40,6 @@ Comenta SITE que a gente te manda o guia completo, com o checklist para dar uma 
 ## Antes de publicar
 - [ ] Responder cada "SITE" no direct com https://omeusite.online/blog/o-que-um-site-profissional-precisa-para-conquistar-clientes
 
-- [ ] Publicar como Collab: convidar @rogercostadev (pedido do Roger em 2026-12-23)
+- [x] Publicado como collab (convite enviado para @rogercostadev)
 
 ## Correções

@@ -1,10 +1,10 @@
 ---
 tipo: publicacao
-status: aguardando-aprovacao
+status: publicado
 rede: instagram
 formato: carrossel
-data: 2026-12-26
-hora: "10:00"
+data: 2026-12-23
+hora: "11:47"
 peca: "[[site-que-conquista-clientes]]"
 arquivos:
   - "Setores/Marketing/Carrosseis/2026-12-23-site-que-conquista-clientes/slides/site-que-conquista-clientes-01.mp4"
@@ -15,10 +15,10 @@ arquivos:
   - "Setores/Marketing/Carrosseis/2026-12-23-site-que-conquista-clientes/slides/site-que-conquista-clientes-06.mp4"
 colaborador: "@rogercostadev"
 palavra_chave: "SITE"
-link: ""
+link: "https://www.instagram.com/p/DhS8WmQEfvb/"
 ---
 
-# Carrossel · site que conquista clientes (sáb 26/12, 10:00)
+# Carrossel · site que conquista clientes (qua 23/12, publicado na hora a pedido do Roger)
 
 ## Legenda
 Seu site é bonito, mas não traz contato?
@@ -30,7 +30,8 @@ Comenta SITE que a gente te manda o guia completo, com o checklist para dar uma 
 #sitesprofissionais #pequenasempresas #negociolocal #presencaonline #sitesporassinatura
 
 ## Checklist
-- [ ] Convidar @rogercostadev como colaborador e aceitar o convite na conta dele
+- [x] Convite de colaboração enviado para @rogercostadev
+- [ ] Aceitar o convite na conta @rogercostadev
 - [ ] Responder cada "SITE" no direct com a mensagem abaixo (manual)
 
 ## Mensagem do direct
