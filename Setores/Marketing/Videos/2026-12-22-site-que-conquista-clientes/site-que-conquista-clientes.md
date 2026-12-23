@@ -1,6 +1,6 @@
 ---
 tipo: video
-status: rascunho
+status: aprovado
 formato: reels
 legenda: sim
 palavra_chave: "SITE"
@@ -29,6 +29,6 @@ Comenta SITE que a gente te manda o guia completo, com o checklist para dar uma 
 #sitesprofissionais #pequenasempresas #negociolocal #presencaonline #sitesporassinatura
 
 ## Antes de publicar
-- [ ] Roteiro aprovado
+- [x] Roteiro aprovado (Roger no chat, 2026-12-22: "Aprovo o roteiro")
 - [ ] Voz gravada
 - [ ] Responder cada "SITE" no direct com https://omeusite.online/blog/o-que-um-site-profissional-precisa-para-conquistar-clientes
