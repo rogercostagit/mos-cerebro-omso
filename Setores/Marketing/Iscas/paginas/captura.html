@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{titulo_aba}}</title>
+<!-- Página de captura da isca (Agentic Marketing OS, módulo Direct/Isca). O Worker serve este arquivo em /c/<slug>.
+     O Worker preenche os campos entre chaves duplas com os dados da campanha (já escapados). Linha com um campo que a campanha não tem
+     (selo, descrição, rodapé, um benefício…) sai inteira; sem nenhum benefício, sai o caderno (entre os comentários nota).
+     O bloco <form> é o contrato do Worker (nomes dos campos, data-passos, data-passo, .progresso, .proximo, .voltar): não renomeie.
+     Cores: troque --destaque pela cor da marca (Memoria/identidade-visual.md). Fonte padrão: Google Sans.
+     Scripts e fontes só de fonts.googleapis.com, fonts.gstatic.com e cdn.jsdelivr.net (política de segurança do Worker). -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Google+Sans:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+<style>
+:root{--fundo:#fff;--txt:#0b0b0b;--sec:#5b5b5b;--destaque:#3730A3;--linha:#dcdcdc;--papel:#fbfbf8;--pauta:#cfe0f0;--margem:#f0a8a8}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fundo);color:var(--txt);font:16px/1.5 "Google Sans",system-ui,sans-serif}
+.pagina{max-width:1080px;margin:0 auto;padding:56px 24px;display:grid;grid-template-columns:1.1fr 1fr;gap:64px;align-items:center;min-height:100vh}
+.pagina>*{min-width:0}
+
+/* texto */
+.selo{margin:0 0 16px;color:var(--destaque);font-weight:600;font-size:13px;letter-spacing:.14em;text-transform:uppercase}
+h1{margin:0 0 18px;font-weight:400;font-size:clamp(34px,4.6vw,52px);line-height:1.05;letter-spacing:-.02em}
+h1 strong{font-weight:500;color:var(--destaque)}
+.descricao{margin:0 0 28px;font-size:18px;color:#2a2a2a;max-width:460px}
+.nota-rodape{margin:22px 0 0;color:var(--sec);font-size:12.5px;line-height:1.45;max-width:460px}
+.erro{max-width:440px;margin:0 0 18px;padding:12px 14px;border-left:3px solid #c62828;background:#fdecea;border-radius:8px;font-size:15px}
+.pagina:not(:has(.nota)){grid-template-columns:1fr;max-width:640px}
+
+/* formulário (contrato do Direct/Isca: nomes dos campos, data-passos, data-passo, .progresso, .proximo, .voltar) */
+form{margin:0;max-width:440px}
+.progresso{height:4px;max-width:440px;background:var(--linha);margin:0 0 20px}.progresso i{display:block;height:100%;background:var(--destaque);transition:width .25s}
+.passo{display:block;margin:0 0 14px}.passo[hidden],.voltar[hidden]{display:none}
+.passo>span,.passo label>span{display:block;font-weight:500;font-size:12px;margin-bottom:10px}
+.passo input[type=text],.passo input[type=email],.passo input[type=tel]{width:100%;border:1.5px solid var(--txt);border-radius:12px;background:#fff;color:var(--txt);padding:15px 16px;font:inherit;font-size:17px}
+.passo input:focus{outline:3px solid var(--destaque);outline-offset:2px}
+.passo small{display:block;color:var(--sec);margin-top:6px;font-size:13px}
+.marca-lgpd{display:flex;gap:10px;align-items:flex-start;color:var(--sec);font-size:13px;margin:16px 0 0}
+.marca-lgpd a{color:inherit}
+.armadilha{position:absolute;left:-9999px;height:0;overflow:hidden}
+.acoes{display:flex;gap:16px;align-items:center;margin-top:20px}
+.botao{border:0;cursor:pointer;background:var(--destaque);color:#fff;font:500 15px/1 "Google Sans",system-ui,sans-serif;letter-spacing:.1em;text-transform:uppercase;padding:18px 38px;border-radius:12px}
+.botao:hover{filter:brightness(.94)}
+.voltar{background:none;border:0;color:var(--sec);cursor:pointer;font:inherit;text-decoration:underline}
+
+/* bloco de notas com o checklist dos benefícios */
+.nota{position:relative;background:var(--papel);padding:40px 28px 30px 62px;transform:rotate(2.5deg);box-shadow:0 20px 44px rgba(0,0,0,.16),0 2px 6px rgba(0,0,0,.07);
+  background-image:linear-gradient(var(--margem),var(--margem)),repeating-linear-gradient(to bottom,transparent 0 51px,var(--pauta) 51px 52px);
+  background-size:2px 100%,100% 100%;background-position:42px 0,0 38px;background-repeat:no-repeat,repeat}
+.nota::before{content:"";position:absolute;left:0;right:0;top:-10px;height:20px;background:radial-gradient(circle at 10px 10px,var(--fundo) 6px,transparent 7px) 0 0/28px 20px repeat-x}
+.nota h2{margin:0 0 4px;font-weight:500;font-size:24px;line-height:52px}
+.nota ul{list-style:none;margin:0;padding:0}
+.nota li{display:flex;align-items:center;gap:14px;min-height:52px;font-size:19px;line-height:1.25}
+.nota svg{flex:0 0 26px;width:26px;height:26px;overflow:visible}
+.nota .caixa{fill:none;stroke:var(--txt);stroke-width:2}
+.nota .marca{fill:none;stroke:var(--destaque);stroke-width:3.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:40;stroke-dashoffset:40;animation:marcar .35s ease-out forwards;animation-delay:calc(.6s + var(--i) * .55s)}
+.nota .destaque{position:relative}
+.nota .destaque svg.circulo{position:absolute;left:-12px;top:-10px;width:calc(100% + 24px);height:calc(100% + 20px);flex:none}
+.nota .circulo ellipse{fill:none;stroke:var(--destaque);stroke-width:2.5;stroke-dasharray:420;stroke-dashoffset:420;animation:marcar .6s ease-out forwards;animation-delay:calc(.6s + var(--n) * .55s)}
+canvas.brush{position:absolute;left:0;top:0;pointer-events:none}
+.nota.com-brush li>svg,.nota.com-brush svg.circulo{visibility:hidden}
+@keyframes marcar{to{stroke-dashoffset:0}}
+@media (prefers-reduced-motion:reduce){.nota .marca,.nota .circulo ellipse{animation:none;stroke-dashoffset:0}}
+
+@media (max-width:860px){
+  .pagina{grid-template-columns:1fr;gap:48px;padding:36px 20px;min-height:0}
+  .nota{max-width:440px;width:100%;margin:0 auto;transform:rotate(1.5deg)}
+  .botao{width:100%}
+}
+</style>
+</head>
+<body>
+<main class="pagina">
+
+  <section>
+    <p class="selo">{{selo}}</p>
+    <h1>{{titulo}} <strong>{{titulo_destaque}}</strong></h1>
+    <p class="descricao">{{descricao}}</p>
+
+    <div class="progresso" aria-hidden="true"><i style="width:25%"></i></div>
+    <div class="erro" role="alert">{{erro}}</div>
+    <form method="post" action="/c/{{slug}}" data-passos>
+      <input type="hidden" name="isca" value="{{isca}}"><input type="hidden" name="post" value="{{post}}">
+      <div class="armadilha" aria-hidden="true"><label>Não preencha <input type="text" name="site" tabindex="-1" autocomplete="off"></label></div>
+      <label class="passo" data-passo><span>Qual é o seu nome?</span><input type="text" name="nome" value="{{v_nome}}" required maxlength="80" autocomplete="name"></label>
+      <label class="passo" data-passo><span>Qual é o seu WhatsApp?</span><input type="tel" name="whatsapp" value="{{v_whatsapp}}" required inputmode="tel" autocomplete="tel" placeholder="(11) 91234-5678"></label>
+      <label class="passo" data-passo><span>Qual é o seu e-mail?</span><input type="email" name="email" value="{{v_email}}" required maxlength="120" autocomplete="email"></label>
+      <div class="passo" data-passo><label><span>E o seu @ do Instagram?</span><input type="text" name="instagram" value="{{v_instagram}}" maxlength="60" placeholder="@seuperfil" autocapitalize="none" autocomplete="off"></label>
+        <small>Opcional. Ajuda a ligar este cadastro ao seu comentário.</small>
+        <label class="marca-lgpd"><input type="checkbox" name="consentimento" value="1" required checked> <span>Concordo em receber o material e que {{empresa}} guarde estes dados para me enviar conteúdo. Posso pedir a exclusão a qualquer momento (veja a <a href="/privacidade">privacidade</a>).</span></label></div>
+      <div class="acoes"><button class="botao proximo" type="submit">{{botao}}</button><button class="voltar" type="button" hidden>Voltar</button></div>
+    </form>
+
+    <p class="nota-rodape">{{rodape}}</p>
+  </section>
+
+  <!-- nota -->
+  <div class="nota" aria-label="O que você ganha">
+    <h2>{{beneficios_titulo}}</h2>
+    <ul>
+      <!-- 3 a 5 benefícios curtos. O último pode ir circulado: troque o <li> pelo modelo com class="destaque" abaixo (--n = número de itens). -->
+      <li style="--i:0"><svg viewBox="0 0 26 26" aria-hidden="true"><rect class="caixa" x="2" y="4" width="20" height="20"/><path class="marca" d="M6 14l5 5 13-15"/></svg>{{beneficio_1}}</li>
+      <li style="--i:1"><svg viewBox="0 0 26 26" aria-hidden="true"><rect class="caixa" x="2" y="4" width="20" height="20"/><path class="marca" d="M6 14l5 5 13-15"/></svg>{{beneficio_2}}</li>
+      <li style="--i:2"><svg viewBox="0 0 26 26" aria-hidden="true"><rect class="caixa" x="2" y="4" width="20" height="20"/><path class="marca" d="M6 14l5 5 13-15"/></svg>{{beneficio_3}}</li>
+      <li style="--i:3"><svg viewBox="0 0 26 26" aria-hidden="true"><rect class="caixa" x="2" y="4" width="20" height="20"/><path class="marca" d="M6 14l5 5 13-15"/></svg>{{beneficio_4}}</li>
+      <li style="--i:4;--n:5"><svg viewBox="0 0 26 26" aria-hidden="true"><rect class="caixa" x="2" y="4" width="20" height="20"/><path class="marca" d="M6 14l5 5 13-15"/></svg><span class="destaque">{{beneficio_destaque}}<svg class="circulo" viewBox="0 0 200 50" preserveAspectRatio="none" aria-hidden="true"><ellipse cx="100" cy="25" rx="97" ry="22" transform="rotate(-1.5 100 25)"/></svg></span></li>
+    </ul>
+  </div>
+  <!-- /nota -->
+
+</main>
+<script>
+/* Script do Direct/Isca: uma pergunta por vez; sem JavaScript, o formulário aparece inteiro.
+   Lembra nome, WhatsApp, e-mail e Instagram neste navegador (localStorage, chave "isca-dados"): na próxima isca
+   do mesmo domínio os campos vêm preenchidos e a pessoa só clica em Continuar. */
+(function(){var f=document.querySelector('form[data-passos]');if(!f)return;var ps=[].slice.call(f.querySelectorAll('[data-passo]')),i=0,
+bar=document.querySelector('.progresso i'),ant=f.querySelector('.voltar'),prox=f.querySelector('.proximo'),rotulo=prox.textContent,
+nomes=['nome','whatsapp','email','instagram'],salvo={};
+try{salvo=JSON.parse(localStorage.getItem('isca-dados'))||{}}catch(x){}
+// o que o Worker já devolveu (erro no envio) vale mais que o salvo
+nomes.forEach(function(n){var c=f.elements[n];if(c&&!c.value&&typeof salvo[n]==='string')c.value=salvo[n]});
+function ver(){ps.forEach(function(p,k){p.hidden=k!==i});ant.hidden=i===0;prox.textContent=i===ps.length-1?rotulo:'Continuar';
+if(bar)bar.style.width=((i+1)/ps.length*100)+'%';var c=ps[i].querySelector('input');if(c&&c.type!=='checkbox')c.focus()}
+// O navegador não valida sozinho: os campos obrigatórios das etapas escondidas travariam o envio sem avisar.
+f.noValidate=true;
+f.addEventListener('submit',function(e){var cs=[].slice.call(ps[i].querySelectorAll('input'));
+for(var k=0;k<cs.length;k++)if(!cs[k].checkValidity()){e.preventDefault();cs[k].reportValidity();return}
+if(i<ps.length-1){e.preventDefault();i++;ver();return}
+var d={};nomes.forEach(function(n){if(f.elements[n])d[n]=f.elements[n].value.trim()});
+try{localStorage.setItem('isca-dados',JSON.stringify(d))}catch(x){}});
+ant.addEventListener('click',function(){if(i>0){i--;ver()}});f.classList.add('com-js');ver()})();
+</script>
+<script src="https://cdn.jsdelivr.net/npm/p5@2.4.0/lib/p5.min.js" integrity="sha256-UvfrralA9N/a9a7wAm5C7RVoHVxB1PLLgZujixGf2fI=" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/p5.brush@3.3.2/dist/p5.brush.js" integrity="sha256-zEpQ2JI23psqC8pbrYrgQkapuJbN61bNRWzxAoGC/R0=" crossorigin="anonymous"></script>
+<script>
+/* Checklist em brush (p5.brush): caixas riscadas à mão, depois os checks um a um e o círculo no último item.
+   Sem p5 (sem internet ou bloqueado), ficam os SVG do HTML. */
+(function(){
+  var nota=document.querySelector(".nota");
+  if(!nota||!window.p5||!window.brush)return;
+  var parado=matchMedia("(prefers-reduced-motion: reduce)").matches;
+  new p5(function(p){
+    brush.instance(p);
+    var tracos=[],w,h,t0;
+    function tremido(a,b,n,amp){ // pontos de a até b com um tremor leve, como mão
+      var pts=[],dx=b[0]-a[0],dy=b[1]-a[1],len=Math.hypot(dx,dy)||1,nx=-dy/len,ny=dx/len;
+      for(var k=0;k<=n;k++){var t=k/n,j=(k&&k<n)?(Math.random()-.5)*amp:0;pts.push([a[0]+dx*t+nx*j,a[1]+dy*t+ny*j])}
+      return pts;
+    }
+    function traco(pts,cor,peso,nome,inicio,dur){tracos.push({pts:pts,cor:cor,peso:peso,nome:nome,inicio:inicio,dur:dur,feito:0})}
+    function pos(el){var x=0,y=0,e=el;while(e&&e!==nota){x+=e.offsetLeft;y+=e.offsetTop;e=e.offsetParent}return{x:x,y:y,w:el.offsetWidth,h:el.offsetHeight}}
+    function caixaDe(li){var r=li.querySelector("svg").getBoundingClientRect(),b=li.getBoundingClientRect(),q=pos(li);
+      // offset* ignora a rotação do caderno; a caixa é a do SVG dentro do li
+      return{x:q.x+(r.left-b.left),y:q.y+(li.offsetHeight-26)/2}}
+    p.setup=function(){
+      w=nota.offsetWidth;h=nota.offsetHeight;
+      var c=p.createCanvas(w,h,p.WEBGL);c.elt.className="brush";c.parent(nota);
+      var est=getComputedStyle(nota),tinta=est.getPropertyValue("--txt").trim()||"#0b0b0b",azul=est.getPropertyValue("--destaque").trim()||"#1aa3e8",
+          itens=[].slice.call(nota.querySelectorAll("li")),t=parado?0:.3;
+      itens.forEach(function(li,i){ // caixas: 4 lados, cada um passando um pouco do canto
+        var b=caixaDe(li),x=b.x+2,y=b.y+4,s=20,o=2;
+        [[[x-o,y],[x+s+o,y-1]],[[x+s,y-o],[x+s+1,y+s+o]],[[x+s+o,y+s],[x-o,y+s+1]],[[x,y+s+o],[x-1,y-o]]].forEach(function(l,k){
+          traco(tremido(l[0],l[1],8,1.2),tinta,2.8,"2B",0,.001)});
+      });
+      t=parado?0:.4;
+      itens.forEach(function(li,i){ // checks
+        var b=caixaDe(li),x=b.x+2,y=b.y+4;
+        traco(tremido([x+3,y+10],[x+9,y+18],6,1),azul,2.6,"marker",parado?0:t+i*.55,.12);
+        traco(tremido([x+9,y+18],[x+26,y-4],10,1.4),azul,2.6,"marker",parado?0:t+i*.55+.12,.22);
+      });
+      var d=nota.querySelector(".destaque");
+      if(d){var q=pos(d),cx=q.x+q.w/2,cy=q.y+q.h/2,rx=q.w/2+14,ry=q.h/2+10,pts=[],n=60;
+        for(var k=0;k<=n;k++){var a=-2.6+k/n*Math.PI*2.25,r=1+(Math.random()-.5)*.03; // passa um pouco do começo, como à mão
+          pts.push([cx+Math.cos(a)*rx*r,cy+Math.sin(a)*ry*r-Math.cos(a)*2])}
+        traco(pts,azul,2.2,"marker",parado?0:t+itens.length*.55,.7)}
+      nota.classList.add("com-brush");t0=p.millis();
+    };
+    // A cada quadro redesenha tudo com a mesma semente: o traço cresce contínuo, sem pontilhar nem tremer.
+    p.draw=function(){
+      var agora=(p.millis()-t0)/1000,pendente=false;
+      p.clear();brush.seed(7);
+      tracos.forEach(function(s){
+        var f=Math.min(1,Math.max(0,(agora-s.inicio)/s.dur));
+        if(f<1)pendente=true;
+        var n=Math.max(2,Math.round(f*(s.pts.length-1))+1);
+        if(f<=0)return;
+        brush.set(s.nome,s.cor,s.peso);
+        brush.spline(s.pts.slice(0,n).map(function(q){return[q[0]-w/2,q[1]-h/2]}),.4);
+      });
+      if(!pendente)p.noLoop();
+    };
+  });
+})();
+</script>
+</body>
+</html>

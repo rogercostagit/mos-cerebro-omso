@@ -1,0 +1,49 @@
+// Instalação omeusite.online.
+// Cópia em cerebro/Setores/Marketing/Iscas/wrangler.empresa.jsonc.
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "omeusite-isca-instagram",
+  "main": "src/index.ts",
+  "account_id": "03dcdb153ad4118734bd8178dcb6be37",
+  "routes": [{ "pattern": "isca.omeusite.online", "custom_domain": true }],
+  "compatibility_date": "2026-10-01",
+  "observability": { "enabled": true },
+
+  // Dois agendamentos (o plano grátis permite 5 por conta). Horários em UTC.
+  //  - a cada minuto: esvazia a fila de envio
+  //  - segunda 09:00 UTC (06:00 em Brasília): renova os tokens do Instagram
+  // Modelos das páginas da isca (captura e entrega) que o Worker serve: a cópia da empresa no cérebro, que ela pode mudar
+  // (cor, textos fixos). Sem a cópia, troque por "./modelos/paginas/paginas.js" (os do módulo). Mudou a cópia: faça o deploy de novo.
+  "alias": { "isca-paginas": "../../../cerebro/Setores/Marketing/Iscas/paginas/paginas.js" },
+
+  "triggers": { "crons": ["* * * * *", "0 9 * * 1"] },
+
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "omeusite-isca-instagram",
+      "database_id": "035c4d5e-ee91-4905-8c0f-be17695a0313",
+      "migrations_dir": "migrations"
+    }
+  ],
+
+  // Valores públicos (não secretos). Os segredos vão com: npx wrangler secret put NOME
+  "vars": {
+    // Endereço público do Worker, com https e SEM barra no final.
+    "APP_URL": "https://isca.omeusite.online",
+    "GRAPH_API_VERSION": "v24.0",
+    // Login da Meta. "facebook" = login unificado (Login do Facebook para Empresas), o único que a Meta oferece
+    // para apps novos: o Instagram precisa estar ligado a uma Página do Facebook. "instagram" = login com Instagram
+    // (só para apps antigos que ainda têm essa opção). Sem a linha, vale "instagram" (instalações de antes da 0.3.0 do módulo).
+    "META_LOGIN": "facebook",
+    // ID da configuração do Login do Facebook para Empresas (Casos de uso ▸ Personalizar ▸ Configurações). Não é segredo.
+    "FB_CONFIG_ID": "",
+    "LIMITE_DMS_HORA": "200",
+    "CONTATO_EMAIL": "",
+    // Nome da empresa nas páginas públicas (privacidade e exclusão de dados).
+    "EMPRESA_NOME": "omeusite.online",
+    // Outros endereços https para onde o "Conectar Instagram" pode voltar, separados por vírgula.
+    // O painel da empresa (http://127.0.0.1:<porta>) já é aceito sem estar aqui.
+    "PAINEL_VOLTAS": ""
+  }
+}
