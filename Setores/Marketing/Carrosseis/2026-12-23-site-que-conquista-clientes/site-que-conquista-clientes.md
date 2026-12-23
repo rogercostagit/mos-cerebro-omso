@@ -4,8 +4,8 @@ status: aguardando-aprovacao
 baseado_em: "artigo do blog: o-que-um-site-profissional-precisa-para-conquistar-clientes"
 motor: outro:svg+chrome (Modelos/estilo-1/gerador)
 estilo: 1
-formato:
-slides_video: []
+formato: misto
+slides_video: [3, 4, 5, 6]
 palavra_chave: "SITE"
 legenda: ver abaixo
 publicado:
@@ -23,6 +23,10 @@ Substitui o Reels do mesmo artigo por enquanto. Série: os 6 artigos do blog, al
 | 4 | 02 · **Funcione bem no *celular*.** Texto que dá para ler sem aproximar. Botão fácil de tocar. Telefone e endereço que abrem com um toque. |
 | 5 | 03 · **Dê motivos para *confiar*.** Fotos suas. Depoimentos verdadeiros. Dados da empresa. |
 | 6 | **Faltam 5.** Contato, velocidade, Google e mais, com um checklist que dá nota para o seu site. Comenta **SITE** que a gente te manda. |
+
+Arquivos: `slides/*-01.png` e `-02.png` parados; 03 a 06 em MP4. Imagem da capa: `imagens/capa-celular.jpeg` (Gemini).
+
+Acrescentado na montagem (tirado do artigo): linhas de apoio dos cartões e, no slide 6, os títulos dos itens 04 a 08 com cadeado.
 
 ## Legenda
 Seu site é bonito, mas não traz contato?
