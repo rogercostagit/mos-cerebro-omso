@@ -1,6 +1,6 @@
 ---
 tipo: carrossel
-status: aguardando-aprovacao
+status: aprovado
 baseado_em: "artigo do blog: o-que-um-site-profissional-precisa-para-conquistar-clientes"
 motor: outro:svg+chrome (Modelos/estilo-1/gerador)
 estilo: 1
