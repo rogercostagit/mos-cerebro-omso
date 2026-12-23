@@ -392,6 +392,7 @@ for (const [id, [a, t, d]] of Object.entries(%ANIM%)) {
   else if (a === 'abre') tl.from(el, { scaleX: 0, transformOrigin: '0% 50%', duration: d, ease: 'power2.inOut' }, t);
   else if (a === 'escreve') tl.from(el, { clipPath: 'inset(0 100% 0 0)', duration: d, ease: 'none' }, t);
   else if (a === 'chega') tl.from(el, { opacity: 0, x: 140, y: 110, duration: d, ease: 'power3.out' }, t);
+  else if (a === 'flutua') tl.to(el, { y: -22, duration: d, yoyo: true, repeat: 2 * Math.floor((DUR - t) / (2 * d)) - 1, ease: 'sine.inOut' }, t);  // sobe e desce, termina no estado do PNG
   else if (a === 'pulsa') { const n = 2 * Math.floor((DUR - t) / (2 * d));  // ida e volta, termina no estado do PNG
                             tl.to(el, { opacity: 0.25, scale: 1.5, transformOrigin: C, duration: d, yoyo: true, repeat: n - 1, ease: 'sine.inOut' }, t); }
   else if (a === 'zoom') tl.from(el, { opacity: 0, scale: 1.08, transformOrigin: C, duration: d, ease: 'power2.out' }, t);

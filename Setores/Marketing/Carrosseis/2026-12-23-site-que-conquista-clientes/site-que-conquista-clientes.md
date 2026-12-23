@@ -4,8 +4,8 @@ status: aguardando-aprovacao
 baseado_em: "artigo do blog: o-que-um-site-profissional-precisa-para-conquistar-clientes"
 motor: outro:svg+chrome (Modelos/estilo-1/gerador)
 estilo: 1
-formato: misto
-slides_video: [3, 4, 5, 6]
+formato: video
+slides_video: [1, 2, 3, 4, 5, 6]
 palavra_chave: "SITE"
 legenda: ver abaixo
 publicado:
@@ -24,7 +24,7 @@ Substitui o Reels do mesmo artigo por enquanto. Série: os 6 artigos do blog, al
 | 5 | 03 · **Dê motivos para *confiar*.** Fotos suas. Depoimentos verdadeiros. Dados da empresa. |
 | 6 | **Faltam 5.** Contato, velocidade, Google e mais, com um checklist que dá nota para o seu site. Comenta **SITE** que a gente te manda. |
 
-Arquivos: `slides/*-01.png` e `-02.png` parados; 03 a 06 em MP4. Imagem da capa: `imagens/capa-celular.jpeg` (Gemini).
+Arquivos: os 6 slides em MP4 (PNG = capa parada de cada um). Na capa só o balão flutua; camadas em `imagens/capa-celular-sem-balao.jpeg` e `capa-balao.jpeg` (Gemini).
 
 Acrescentado na montagem (tirado do artigo): linhas de apoio dos cartões e, no slide 6, os títulos dos itens 04 a 08 com cadeado.
 
@@ -39,5 +39,7 @@ Comenta SITE que a gente te manda o guia completo, com o checklist para dar uma 
 
 ## Antes de publicar
 - [ ] Responder cada "SITE" no direct com https://omeusite.online/blog/o-que-um-site-profissional-precisa-para-conquistar-clientes
+
+- [ ] Publicar como Collab: convidar @rogercostadev (pedido do Roger em 2026-12-23)
 
 ## Correções
