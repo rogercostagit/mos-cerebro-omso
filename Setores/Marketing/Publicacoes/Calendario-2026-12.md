@@ -23,6 +23,7 @@ Frequência: 3 posts por semana (2 carrosséis + 1 Reels), definida por Roger em
 | qua 23/12 | agora | Instagram | Carrossel "Seu site é bonito, mas ninguém chama?" ([[2026-12-23-carrossel-site-que-conquista-clientes]]), collab com @rogercostadev | SITE | publicado |
 | qua 23/12 | agora | Instagram | Reels "Sua empresa aparece no Google Maps?" ([[2026-12-23-reels-google-meu-negocio]]), collab com @rogercostadev | MAPS | publicado |
 | qua 23/12 | agora | Instagram | Carrossel "O cliente gostou, mas não chamou?" ([[2026-12-23-carrossel-whatsapp-no-site]]), collab com @rogercostadev | WHATS | publicado |
+| qui 24/12 | 09:00 | Instagram | Post "Neste Natal, descanse. Seu site fica no ar." ([[2026-12-24-post-feliz-natal]]) | nenhuma | agendado |
 
 ## Já publicados
 - 2026-12-07 · Carrossel "Template fixo ou layout adaptado?" · https://www.instagram.com/p/Dgqmv1XERwl/
