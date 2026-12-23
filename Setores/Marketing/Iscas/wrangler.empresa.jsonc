@@ -16,7 +16,8 @@
   // (cor, textos fixos). Sem a cópia, troque por "./modelos/paginas/paginas.js" (os do módulo). Mudou a cópia: faça o deploy de novo.
   "alias": { "isca-paginas": "../../../cerebro/Setores/Marketing/Iscas/paginas/paginas.js" },
 
-  "triggers": { "crons": ["* * * * *", "0 9 * * 1"] },
+  // Sem agendamento: a conta Cloudflare no plano grátis já usa os 5 crons. A DM sai na hora pelo webhook; lembrete e repetição de falha só saem no próximo comentário.
+  "triggers": { "crons": [] },
 
   "d1_databases": [
     {
