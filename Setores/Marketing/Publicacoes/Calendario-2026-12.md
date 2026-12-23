@@ -21,6 +21,7 @@ Frequência: 3 posts por semana (2 carrosséis + 1 Reels), definida por Roger em
 |---|---|---|---|---|---|
 | dom 20/12 | 08:00 | Instagram | Reels "Site por assinatura" ([[2026-12-20-reels-site-por-assinatura]]) | nenhuma | agendado |
 | qua 23/12 | agora | Instagram | Carrossel "Seu site é bonito, mas ninguém chama?" ([[2026-12-23-carrossel-site-que-conquista-clientes]]), collab com @rogercostadev | SITE | publicado |
+| qua 23/12 | agora | Instagram | Reels "Sua empresa aparece no Google Maps?" ([[2026-12-23-reels-google-meu-negocio]]), collab com @rogercostadev | MAPS | publicado |
 
 ## Já publicados
 - 2026-12-07 · Carrossel "Template fixo ou layout adaptado?" · https://www.instagram.com/p/Dgqmv1XERwl/

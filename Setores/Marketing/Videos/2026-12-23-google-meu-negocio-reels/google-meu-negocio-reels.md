@@ -1,6 +1,7 @@
 ---
 tipo: video
-status: aprovado   # Roger no chat, 2026-12-23: "Aprovo o vídeo"
+status: publicado   # vídeo aprovado pelo Roger em 2026-12-23
+publicado: 2026-12-23
 formato: reels
 legenda: sim
 bruto: "C:/Users/Roger Costa/Documents/Gravações de som/Gravando (37).m4a"
