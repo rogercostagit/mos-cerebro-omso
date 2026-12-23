@@ -1,6 +1,6 @@
 ---
 tipo: video
-status: aguardando-aprovacao
+status: aprovado
 formato: reels
 legenda: sim
 palavra_chave: "MAPS"
@@ -29,6 +29,6 @@ Comenta MAPS que a gente te manda o guia completo, com o checklist para dar uma 
 #googlemeunegocio #googlemaps #pequenasempresas #negociolocal #presencaonline
 
 ## Antes de publicar
-- [ ] Roteiro aprovado
+- [x] Roteiro aprovado (Roger no chat, 2026-12-23)
 - [ ] Voz gravada
 - [ ] Responder cada "MAPS" no direct com https://omeusite.online/blog/google-meu-negocio-como-aparecer-no-maps-da-sua-cidade
