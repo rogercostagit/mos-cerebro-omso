@@ -1,8 +1,11 @@
 ---
 tipo: video
-status: aprovado
+status: aguardando-aprovacao   # roteiro aprovado; falta aprovar o vídeo
 formato: reels
 legenda: sim
+bruto: "C:/Users/Roger Costa/Documents/Gravações de som/Gravando (37).m4a"
+render: "google-meu-negocio-reels.mp4"   # nesta pasta, fora do git
+thumbnail: "capa.png"
 palavra_chave: "MAPS"
 baseado_em: "artigo do blog: google-meu-negocio-como-aparecer-no-maps-da-sua-cidade"
 ---
@@ -30,5 +33,12 @@ Comenta MAPS que a gente te manda o guia completo, com o checklist para dar uma 
 
 ## Antes de publicar
 - [x] Roteiro aprovado (Roger no chat, 2026-12-23)
-- [ ] Voz gravada
+- [x] Voz gravada (2026-12-23)
+- [ ] Vídeo aprovado pelo Roger
 - [ ] Responder cada "MAPS" no direct com https://omeusite.online/blog/google-meu-negocio-como-aparecer-no-maps-da-sua-cidade
+
+## Edição (v1, 2026-12-23)
+- Projeto: `~/mos-videos/reels-google-maps/`. 39,5 s. Só saíram silêncios; pausa de 1,1 a 1,5 s no fim de cada raciocínio.
+- Pedido do Roger para este Reels: fundo branco em todas as cenas, texto preto, roxo #3730A3 só nos destaques, tudo em Albert Sans, objetos em vidro fosco.
+- Ícones 3D em vidro feitos no Gemini do Roger (em `imagens/`, fundo transparente). Pizzarias e notas são fictícias.
+- Falado diferente do roteiro: "O nome no perfil? Apenas o nome." (a tela segue a fala).
