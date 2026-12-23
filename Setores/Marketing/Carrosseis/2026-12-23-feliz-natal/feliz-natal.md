@@ -1,6 +1,6 @@
 ---
 tipo: post
-status: aguardando-aprovacao
+status: aprovado
 baseado_em: "[[whatsapp-no-site]]"
 motor: outro:html+chrome
 estilo: branco com vidro, em vermelho de Natal (#C8102E no lugar do roxo)
@@ -31,6 +31,6 @@ Feliz Natal para você, sua família e sua equipe.
 #feliznatal #pequenasempresas #negociolocal #sitesprofissionais
 
 ## Antes de publicar
-- [ ] Arte, frase e legenda aprovadas pelo Roger
+- [x] Arte, frase e legenda aprovadas pelo Roger (no chat, 2026-12-23: "Pode agendar")
 
 ## Correções
