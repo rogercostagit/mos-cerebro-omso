@@ -19,7 +19,7 @@ Toda sessão de trabalho; toda reunião; todo processo novo.
 2. **[IA]** Processo novo: criar `Setores/<Setor>/Processos/NOME-DO-PROCESSO.md` a partir de `Templates/processo.md` (objetivo, dono, gatilho, passo a passo, aprovações, erros, potencial de automação).
 3. **[IA]** Reunião: ata em `Reunioes/AAAA-MM-DD-assunto.md`; cada tarefa vira nota em `Tarefas/` com dono e prazo.
 4. **[Pessoa · confirma]** Estrutura nova (pasta, setor) só depois do ok.
-5. **[IA]** Fim da sessão: commit + push do cérebro.
+5. **[IA]** Fim da sessão: `node scripts/marketing-os.mjs salvar "<o que mudou>"`.
 
 ## Revisão mensal
 1. **[IA]** Listar tarefas atrasadas, processos sem dono, aprendizados repetidos.
