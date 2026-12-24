@@ -1,6 +1,6 @@
 ---
 tipo: carrossel
-status: aguardando-aprovacao
+status: aprovado
 baseado_em: "artigo do blog: google-meu-negocio-como-aparecer-no-maps-da-sua-cidade"
 motor: outro:svg+chrome
 estilo: branco com vidro
@@ -35,7 +35,7 @@ No slide 5, "Receba o guia completo, com o checklist..." ficou no subtítulo e "
 
 ## Antes de publicar
 - [x] Texto aprovado (Roger no chat, 2026-12-24: "Aprovo, pode montar")
-- [ ] Slides aprovados
+- [x] Slides aprovados (Roger no chat, 2026-12-24: "Aprovado, pode agendar para o dia 26 às 8h")
 - [ ] Responder cada "MAPS" no direct com https://omeusite.online/blog/google-meu-negocio-como-aparecer-no-maps-da-sua-cidade
 
 ## Correções
