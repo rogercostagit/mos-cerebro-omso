@@ -34,5 +34,7 @@ A gente cuida do site, você cuida do negócio. Conheça os planos em omeusite.o
 #pequenasempresas #negociolocal #presencaonline #sitesprofissionais #instagramparaempresas
 
 ## Antes de publicar
-- [ ] Texto aprovado
+- [x] Texto aprovado (Roger no chat, 2026-12-24: "Aprovo, pode montar")
 - [ ] Slides aprovados
+
+Montagem: `design/instagram-nao-e-site.html`, motor `html` (`node scripts/marketing-os.mjs slides`).

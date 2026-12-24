@@ -1,0 +1,76 @@
+<!doctype html>
+<!-- Padrão 10 · Tipográfico, com os pesos da marca (300 e 500). -->
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<style>
+.slide{padding:80px;display:flex;flex-direction:column;--d:var(--destaque)}
+.cor{background:var(--primaria);color:var(--sobre-primaria);--d:var(--sobre-primaria)}
+.inverso{background:var(--texto);color:var(--fundo);--d:var(--fundo)}
+.bloco{flex:1;display:flex;flex-direction:column;justify-content:center;font-family:var(--fonte-titulo);letter-spacing:-.03em;min-height:0}
+.bloco span{display:block;width:max-content;white-space:nowrap;font-size:100px;line-height:1.02;font-weight:500}
+.leve{font-weight:300 !important}
+.d{color:var(--d)}
+.vazado{color:transparent;-webkit-text-stroke:4px var(--d)}
+.risco{text-decoration:line-through;text-decoration-thickness:.08em}
+.frase{font:300 88px/1.16 var(--fonte-titulo);letter-spacing:-.02em;margin:auto 0;text-wrap:balance}
+.frase b{font-weight:500}.frase .d{font-weight:500}
+.canto{margin:auto 0 0}
+.menor{font-size:42px;line-height:1.42;margin:44px 0 0;max-width:800px;text-wrap:pretty}
+.rodape{display:flex;justify-content:space-between;font-size:30px;padding-top:44px}
+.eco{flex:1;display:grid;align-content:center;font:500 100px/1 var(--fonte-titulo);letter-spacing:-.03em}
+.eco span{display:block;width:max-content;white-space:nowrap}
+.eco span:nth-child(1),.eco span:nth-child(5){opacity:.12}.eco span:nth-child(2),.eco span:nth-child(4){opacity:.35}
+.eco span:nth-child(3){color:var(--d)}
+</style>
+</head>
+<body>
+
+<section class="slide cor">
+  <div class="bloco"><span class="leve">Seu Instagram</span><span class="leve">não é</span><span class="">seu site</span></div>
+  <div class="rodape"><span>@omeusite.online</span><span class="pag"></span></div>
+</section>
+
+<section class="slide">
+  <p class="frase">No Instagram, sua empresa aparece <span class="d">entre um vídeo e outro.</span> E o cliente segue rolando.</p>
+  <div class="rodape"><span>@omeusite.online</span><span class="pag"></span></div>
+</section>
+
+<section class="slide cor">
+  <div class="eco"><span>passou</span><span>passou</span><span>passou</span><span>passou</span><span>passou</span></div>
+  <div class="rodape"><span>@omeusite.online</span><span class="pag"></span></div>
+</section>
+
+<section class="slide">
+  <div class="bloco"><span class="leve">Curtida</span><span class="leve">não é</span><span class="d">contato</span></div>
+  <div class="rodape"><span>@omeusite.online</span><span class="pag"></span></div>
+</section>
+
+<section class="slide cor">
+  <p class="frase canto">No site, o cliente <b>encontra tudo.</b></p>
+  <p class="menor">Serviços, endereço, horário e o botão do WhatsApp no mesmo lugar. Sem procurar em post antigo. E quem pesquisa no Google também pode chegar até você.</p>
+  <div class="rodape"><span>@omeusite.online</span><span class="pag"></span></div>
+</section>
+
+<section class="slide">
+  <div class="bloco"><span class="leve">O Instagram</span><span class="d">atrai</span><span class="leve">O site</span><span class="d">explica</span></div>
+  <div class="rodape"><span>@omeusite.online</span><span class="pag"></span></div>
+</section>
+
+<section class="slide cor">
+  <div class="bloco"><span class="leve">Conheça</span><span class="">os planos</span><span class="leve">omeusite.online</span></div>
+  <div class="rodape"><span>@omeusite.online</span><span class="pag"></span></div>
+</section>
+
+<script>
+const slides=[...document.querySelectorAll('section.slide')],dois=(n)=>String(n).padStart(2,'0');
+slides.forEach((s,i)=>s.querySelectorAll('.pag').forEach((p)=>p.textContent=dois(i+1)+'/'+dois(slides.length)));
+// cada linha cresce até a largura do slide; se a pilha passar da altura, todas diminuem juntas
+document.fonts.ready.then(()=>document.querySelectorAll('.bloco,.eco').forEach((b)=>{
+  const ls=[...b.children],tam=ls.map((l)=>Math.min(b.classList.contains('eco')?230:600,100*920/l.getBoundingClientRect().width));
+  const k=Math.min(1,1040/tam.reduce((s,t)=>s+t*1.02,0));
+  ls.forEach((l,i)=>l.style.fontSize=tam[i]*k+'px');
+}));
+</script>
+</body>
+</html>
