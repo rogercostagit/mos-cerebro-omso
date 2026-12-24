@@ -44,3 +44,4 @@ Passos 5 e 10.
 - Vídeo cujo último quadro não bate com o PNG: quem vê a capa estranha a troca.
 
 ## Aprendizados
+- 2026-12-24 · Roger (título de capa) · Título grande chamativo, já com número e promessa ("3 dicas para sua empresa aparecer no Google Maps"); regra completa em [[tom-de-voz]], "Títulos de capa".

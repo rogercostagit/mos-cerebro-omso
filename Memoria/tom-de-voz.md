@@ -24,6 +24,12 @@
 - Comparação de preços de mercado sempre com "são estimativas e podem variar".
 - Sem travessão como separador; sem emoji no meio de frase.
 
+## Títulos de capa (carrossel e Reels)
+- O título grande já entrega a promessa inteira, com o número: "3 dicas para sua empresa aparecer no Google Maps".
+- Nunca dividir em título genérico grande + "3 dicas" pequeno embaixo.
+- Chamativo, "gritante": número, benefício concreto e o nome do lugar onde o dono quer aparecer (Google, Maps), no padrão que funciona na internet.
+- Continua valendo não prometer resultado de vendas nem inventar dado.
+
 ## Esqueletos que funcionam
 - **Gancho de carrossel:** pergunta ou contraste curto sobre o problema do dono do negócio (ex.: "Seu negócio ainda não aparece no Google?").
 - **CTA de comentário:** a definir (ainda sem perfil nas redes).
