@@ -1,6 +1,6 @@
 ---
 tipo: video
-status: aguardando-aprovacao   # roteiro aprovado em 2026-12-24; falta aprovar o vídeo
+status: aprovado   # vídeo aprovado pelo Roger em 2026-12-24
 formato: reels
 legenda: sim
 bruto: "C:/Users/Roger Costa/Downloads/WhatsApp Audio 2026-12-24 at 13.05.07.mp4"
@@ -73,7 +73,7 @@ Comenta BLOG que a gente te manda o guia completo, com o gerador de ideias e o c
 ## Antes de publicar
 - [x] Roteiro aprovado (Roger no chat, 2026-12-24: "Aprovo o roteiro")
 - [x] Voz gravada (2026-12-24)
-- [ ] Vídeo aprovado
+- [x] Vídeo aprovado (Roger no chat, 2026-12-24: pediu o logo no topo da capa e "pode agendar")
 - [ ] Responder cada "BLOG" no direct com https://omeusite.online/blog/como-um-blog-traz-clientes-para-sua-empresa-pelo-google
 
 ## Edição (v1, 2026-12-24)
@@ -83,3 +83,4 @@ Comenta BLOG que a gente te manda o guia completo, com o gerador de ideias e o c
 - Falado diferente do roteiro: "Comente BLOG que a gente te envia" e "Agora, quanto custa pintar um apartamento? Aí sim" (a tela segue a fala).
 - Trechos em que a transcrição ouviu outra coisa e a tela ficou com o roteiro: "anote o que mais perguntam" (ouviu "anote mais perguntas"), "antes de publicar" (ouviu "onde publicar"), "o cliente pesquisa" (uma das leituras ouviu "a gente pesquisa"). Conferir na aprovação.
 - Empresas, buscas e conversas na tela são fictícias.
+- Capa v2 (Roger): logo da omeusite.online no topo, centralizado.

@@ -5,6 +5,7 @@ Toda correção vira regra, para não se repetir. **Mais nova no topo.** Os agen
 Formato: `- AAAA-MM-DD · <área> · <regra, em uma frase> (pedido por <pessoa>)`
 
 ---
+- 2026-12-24 · capa de Reels · Logo da omeusite.online no topo da capa, centralizado (pedido por Roger)
 - 2026-12-24 · copy · Título de capa chamativo e completo, com número e promessa no próprio título grande ("3 dicas para sua empresa aparecer no Google Maps"), nunca "Sua empresa aparece no Google Maps" grande e "3 dicas" pequeno; ver [[tom-de-voz]] (pedido por Roger)
 - 2026-12-07 · tipografia · Título em peso 300; só as palavras de destaque em 500 (pedido por Roger)
 
