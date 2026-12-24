@@ -1,11 +1,11 @@
 ---
 tipo: video
-status: aprovado   # roteiro; o vídeo ainda passa por aprovação
+status: aguardando-aprovacao   # roteiro aprovado em 2026-12-24; falta aprovar o vídeo
 formato: reels
 legenda: sim
-bruto: ""
-render: ""
-thumbnail: ""
+bruto: "C:/Users/Roger Costa/Downloads/WhatsApp Audio 2026-12-24 at 13.05.07.mp4"
+render: "blog-que-traz-clientes.mp4"   # nesta pasta, fora do git
+thumbnail: "capa.png"
 palavra_chave: "BLOG"
 baseado_em: "artigo do blog: como-um-blog-traz-clientes-para-sua-empresa-pelo-google"
 ---
@@ -72,6 +72,14 @@ Comenta BLOG que a gente te manda o guia completo, com o gerador de ideias e o c
 
 ## Antes de publicar
 - [x] Roteiro aprovado (Roger no chat, 2026-12-24: "Aprovo o roteiro")
-- [ ] Voz gravada
+- [x] Voz gravada (2026-12-24)
 - [ ] Vídeo aprovado
 - [ ] Responder cada "BLOG" no direct com https://omeusite.online/blog/como-um-blog-traz-clientes-para-sua-empresa-pelo-google
+
+## Edição (v1, 2026-12-24)
+- Projeto: `~/mos-videos/reels-blog/`. 79,7 s. Saíram os silêncios e um falso começo ("como se fosse..."); entrou uma pausa de ~1 s em cada troca de cena.
+- Uma cena a mais que o plano: o CTA ganhou fundo branco próprio (10 cenas).
+- Porta e microfone feitos em código; os outros objetos em vidro vêm do Reels do Maps e dos carrosséis.
+- Falado diferente do roteiro: "Comente BLOG que a gente te envia" e "Agora, quanto custa pintar um apartamento? Aí sim" (a tela segue a fala).
+- Trechos em que a transcrição ouviu outra coisa e a tela ficou com o roteiro: "anote o que mais perguntam" (ouviu "anote mais perguntas"), "antes de publicar" (ouviu "onde publicar"), "o cliente pesquisa" (uma das leituras ouviu "a gente pesquisa"). Conferir na aprovação.
+- Empresas, buscas e conversas na tela são fictícias.
