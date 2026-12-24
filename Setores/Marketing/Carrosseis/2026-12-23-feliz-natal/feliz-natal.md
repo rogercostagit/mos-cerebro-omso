@@ -1,6 +1,7 @@
 ---
 tipo: post
-status: aprovado
+status: publicado
+link: "https://www.instagram.com/p/DhVG1QqDKw3/"
 baseado_em: "[[whatsapp-no-site]]"
 motor: outro:html+chrome
 estilo: branco com vidro, em vermelho de Natal (#C8102E no lugar do roxo)
