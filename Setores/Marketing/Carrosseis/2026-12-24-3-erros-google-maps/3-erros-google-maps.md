@@ -4,8 +4,8 @@ status: aguardando-aprovacao
 baseado_em: "artigo do blog: google-meu-negocio-como-aparecer-no-maps-da-sua-cidade"
 motor: outro:svg+chrome
 estilo: branco com vidro
-formato:
-slides_video:
+formato: video
+slides_video: [1, 2, 3, 4, 5]
 palavra_chave: "MAPS"
 legenda: ver abaixo
 ---
@@ -29,8 +29,12 @@ Comenta MAPS que a gente te manda o guia completo, com o checklist.
 
 #googlemeunegocio #googlemaps #pequenasempresas #negociolocal #presencaonline
 
+Montagem: `design/gerar.py` (slides e animação), `design/previa.sh` (PNG), `design/render.sh` (MP4). Objetos gerados no Gemini (conversa "Ícones 3D em Glassmorphism") em `imagens/`, recortados por `design/recorta.py`.
+
+No slide 5, "Receba o guia completo, com o checklist..." ficou no subtítulo e "Comenta MAPS que a gente te manda" embaixo do campo.
+
 ## Antes de publicar
-- [ ] Texto aprovado
+- [x] Texto aprovado (Roger no chat, 2026-12-24: "Aprovo, pode montar")
 - [ ] Slides aprovados
 - [ ] Responder cada "MAPS" no direct com https://omeusite.online/blog/google-meu-negocio-como-aparecer-no-maps-da-sua-cidade
 
