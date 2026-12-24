@@ -10,5 +10,7 @@ def corta(im, nome, furos=(), larg=900):
     c = c.resize(t, Image.LANCZOS); a = a.resize(t, Image.LANCZOS).filter(ImageFilter.GaussianBlur(1)); c.putalpha(a)
     c.save(f'animacao/assets/{nome}.png'); print(nome, t, bb)
 g = Image.open('imagens/gemini-objetos.jpeg'); W, H = g.size
-for i, n in enumerate(['mapa', 'selo', 'etiquetas', 'lupa']):
+for i, n in enumerate(['mapa', None, 'etiquetas', 'lupa']):
+    if not n: continue
     x, y = i % 2 * W // 2, i // 2 * H // 2; corta(g.crop((x + 4, y + 4, x + W // 2 - 4, y + H // 2 - 4)), n)
+corta(Image.open('imagens/gemini-selo-check.jpeg'), 'selo')

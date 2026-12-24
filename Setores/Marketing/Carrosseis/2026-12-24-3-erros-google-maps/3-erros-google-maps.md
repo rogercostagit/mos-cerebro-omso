@@ -39,3 +39,4 @@ No slide 5, "Receba o guia completo, com o checklist..." ficou no subtítulo e "
 - [ ] Responder cada "MAPS" no direct com https://omeusite.online/blog/google-meu-negocio-como-aparecer-no-maps-da-sua-cidade
 
 ## Correções
+- 2026-12-24 (Roger): título da capa menor e imagem mais baixa; slide 2 com selo de verificado com check (o selo liso não se entendia); fundos alternando branco e roxo da marca; animação.

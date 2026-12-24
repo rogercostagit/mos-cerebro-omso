@@ -44,4 +44,5 @@ Passos 5 e 10.
 - Vídeo cujo último quadro não bate com o PNG: quem vê a capa estranha a troca.
 
 ## Aprendizados
+- 2026-12-24 · Roger (visual) · Alternar fundo branco e roxo da marca entre os slides; slides animados (linha que se desenha, objeto que se mexe); capa com título grande, mas sem tomar o slide (~96 px em 4 linhas); objeto precisa ser entendido de cara (verificação = selo com check).
 - 2026-12-24 · Roger (título de capa) · Título grande chamativo, já com número e promessa ("3 dicas para sua empresa aparecer no Google Maps"); regra completa em [[tom-de-voz]], "Títulos de capa".

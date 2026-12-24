@@ -24,10 +24,11 @@ h1{position:absolute;left:70px;right:70px;top:180px;font-size:88px;line-height:1
 .bl{position:absolute;border-radius:44px;padding:32px 38px;font-size:38px;line-height:1.3;z-index:5}
 '''
 JS = '''const tl=gsap.timeline({paused:true}),D=%s,$=s=>[...document.querySelectorAll(s)];
+tl.fromTo('.linha',{clipPath:'inset(0 100%% 0 0)'},{clipPath:'inset(0 0%% 0 0)',duration:1.6,ease:'power2.inOut'},0);
 $('[data-sobe]').forEach(e=>tl.from(e,{y:70,opacity:0,duration:.55,ease:'power3.out'},+e.dataset.sobe));
 $('[data-pop]').forEach(e=>tl.from(e,{scale:.5,opacity:0,duration:.5,ease:'back.out(1.8)'},+e.dataset.pop));
 $('[data-aparece]').forEach(e=>tl.from(e,{opacity:0,duration:.35},+e.dataset.aparece));
-$('[data-boia]').forEach(e=>tl.to(e,{y:-20,duration:D/4,yoyo:true,repeat:3,ease:'sine.inOut'},0));
+$('[data-boia]').forEach(e=>tl.to(e,{y:-34,rotation:3,duration:D/4,yoyo:true,repeat:3,ease:'sine.inOut'},0));
 $('[data-digita]').forEach(e=>{const f=e.dataset.digita,o={n:0},u=()=>{e.textContent=f.slice(0,Math.round(o.n))};u();tl.to(o,{n:f.length,duration:+e.dataset.d,ease:'none',onUpdate:u},+e.dataset.t)});
 %s
 tl.to({},{duration:.01},D-.01);window.__timelines={main:tl};if(location.hash==='#fim')tl.progress(1);'''
@@ -38,9 +39,14 @@ def fundo(i, luz):
                 for x in range(8) for y in range(10) if random.random() < .4)
     x0 = (i - 1) * 1080
     return (f'<svg class="fundo" viewBox="0 0 1080 1350">{q}</svg><div class="luz" style="left:{luz[0]}px;top:{luz[1]}px"></div>'
-            f'<svg class="fundo" viewBox="{x0} 0 1080 1350"><path d="{LINHA}" fill="none" stroke="#3730A3" stroke-width="5" stroke-linecap="round"/></svg>')
+            f'<svg class="fundo linha" viewBox="{x0} 0 1080 1350"><path d="{LINHA}" fill="none" stroke="#3730A3" stroke-width="5" stroke-linecap="round"/></svg>')
+
+ESCURO = '''#root,html,body{background:#3730A3}#root{color:#fff}.topo .g{background:#fff}.topo .g img{filter:invert(1)}.topo .n span{color:#C7CBFF}
+h1 b,.ey{color:#A5B4FC}.sub{color:#D9DCFF}.sub b{color:#fff}.fundo rect{fill:#fff}.fundo path{stroke:#A5B4FC}.v{color:#111}.v b{color:#3730A3}
+.luz{background:radial-gradient(circle,rgba(165,180,252,.45) 0%,rgba(165,180,252,.14) 42%,rgba(165,180,252,0) 70%)}'''
 
 def slide(i, dur, corpo, js='', luz=(40, 400), css=''):
+    if i % 2 == 0: css += ESCURO
     topo = ('<div class="topo"><div class="g"><img src="assets/icone.svg"></div><div class="n">omeusite.online<span>Sites por assinatura</span></div>'
             f'<div class="p">{i:02d}/{N:02d}</div></div>')
     (A / f's{i:02d}.html').write_text(
@@ -53,8 +59,8 @@ EY = '.ey{position:absolute;left:70px;top:168px;font-size:28px;font-weight:500;l
 seta = '<svg class="a" style="right:70px;top:1226px" width="70" height="44" fill="none" stroke="#3730A3" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 22h60M46 4l18 18-18 18"/></svg>'
 
 # 1 · capa
-slide(1, 6, '''<div class="a" data-boia style="left:220px;top:150px"><img class="obj" style="position:static;width:640px" src="assets/mapa.png"></div>
-<h1 style="top:700px;font-size:122px;line-height:1.02;letter-spacing:-4px">3 erros que<br><b>escondem</b> sua<br>empresa no<br><b>Google Maps</b></h1>
+slide(1, 6, '''<div class="a" data-boia style="left:220px;top:235px"><img class="obj" style="position:static;width:640px" src="assets/mapa.png"></div>
+<h1 style="top:800px;font-size:96px;line-height:1.04;letter-spacing:-3px">3 erros que<br><b>escondem</b> sua<br>empresa no<br><b>Google Maps</b></h1>
 <div class="sub" style="top:1230px">Veja se algum deles está no seu perfil.</div>''' + seta, luz=(40, 0))
 
 # 2 · erro 1
