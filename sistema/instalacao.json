@@ -4,8 +4,9 @@
   "modulos": [
     {
       "id": "nucleo/voz-e-marca",
-      "versao": "0.2.0",
-      "instalado_em": "2026-12-07"
+      "versao": "0.4.0",
+      "instalado_em": "2026-12-24",
+      "atualizado_em": "2026-12-24"
     },
     {
       "id": "nucleo/midia",
@@ -14,33 +15,39 @@
     },
     {
       "id": "marketing/referencias",
-      "versao": "0.2.0",
-      "instalado_em": "2026-12-07"
+      "versao": "0.3.0",
+      "instalado_em": "2026-12-24",
+      "atualizado_em": "2026-12-24"
     },
     {
       "id": "marketing/criador-carrossel",
-      "versao": "0.8.0",
-      "instalado_em": "2026-12-07"
+      "versao": "0.11.0",
+      "instalado_em": "2026-12-24",
+      "atualizado_em": "2026-12-24"
     },
     {
       "id": "marketing/editor-video",
-      "versao": "0.7.0",
-      "instalado_em": "2026-12-07"
+      "versao": "0.9.0",
+      "instalado_em": "2026-12-24",
+      "atualizado_em": "2026-12-24"
     },
     {
       "id": "marketing/publicacao",
-      "versao": "0.2.0",
-      "instalado_em": "2026-12-07"
+      "versao": "0.3.0",
+      "instalado_em": "2026-12-24",
+      "atualizado_em": "2026-12-24"
     },
     {
       "id": "marketing/replicador",
-      "versao": "0.1.0",
-      "instalado_em": "2026-12-07"
+      "versao": "0.2.0",
+      "instalado_em": "2026-12-24",
+      "atualizado_em": "2026-12-24"
     },
     {
       "id": "nucleo/cerebro",
-      "versao": "0.2.0",
-      "instalado_em": "2026-12-07"
+      "versao": "0.3.0",
+      "instalado_em": "2026-12-24",
+      "atualizado_em": "2026-12-24"
     }
   ],
   "processos": {
