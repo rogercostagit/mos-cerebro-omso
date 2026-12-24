@@ -1,6 +1,6 @@
 ---
 tipo: video
-status: aguardando-aprovacao
+status: aprovado   # roteiro; o vídeo ainda passa por aprovação
 formato: reels
 legenda: sim
 bruto: ""
@@ -71,7 +71,7 @@ Comenta BLOG que a gente te manda o guia completo, com o gerador de ideias e o c
 #blogparaempresas #pequenasempresas #negociolocal #presencaonline #sitesprofissionais
 
 ## Antes de publicar
-- [ ] Roteiro aprovado
+- [x] Roteiro aprovado (Roger no chat, 2026-12-24: "Aprovo o roteiro")
 - [ ] Voz gravada
 - [ ] Vídeo aprovado
 - [ ] Responder cada "BLOG" no direct com https://omeusite.online/blog/como-um-blog-traz-clientes-para-sua-empresa-pelo-google
