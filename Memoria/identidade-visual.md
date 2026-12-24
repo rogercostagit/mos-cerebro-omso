@@ -20,6 +20,7 @@
 - Peso padrão: **300** (Light) em tudo
 - Títulos: peso **300**; só as palavras de destaque do título em **500**
 - Destaque **500** (Medium) também em: preços, números, selos, botões e eyebrows
+- Exceção: no estilo **Tipográfico** (Padrão 10 de carrossel), o destaque vai em **800** (Roger, 2026-12-24)
 - Títulos: em caixa normal (só a primeira letra e nomes próprios em maiúscula), nunca tudo em maiúscula
 - Eyebrow (tag pequena acima do título): tamanho menor (~18 px num slide de 1080), caixa alta, espaçada, peso 500, roxo
 

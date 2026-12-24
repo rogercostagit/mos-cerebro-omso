@@ -1,6 +1,6 @@
 ---
 tipo: carrossel
-status: aguardando-aprovacao
+status: aprovado
 baseado_em: ""
 motor: html
 estilo: padrao-10
@@ -12,7 +12,7 @@ legenda: ver abaixo
 
 # Seu Instagram não é seu site
 
-Teste do Padrão 10 · Tipográfico, pedido pelo Roger em 2026-12-24. Fundos alternados entre roxo e branco; Albert Sans 300, destaque 500.
+Teste do Padrão 10 · Tipográfico, pedido pelo Roger em 2026-12-24. Fundos alternados entre roxo e branco; Albert Sans 300, destaque 800 (escolha do Roger; a versão com 500 está em `design/teste-leve/`).
 
 | # | Texto | Fundo |
 |---|---|---|
@@ -35,6 +35,6 @@ A gente cuida do site, você cuida do negócio. Conheça os planos em omeusite.o
 
 ## Antes de publicar
 - [x] Texto aprovado (Roger no chat, 2026-12-24: "Aprovo, pode montar")
-- [ ] Slides aprovados
+- [x] Slides aprovados (Roger no chat, 2026-12-24: "Fica a pesada")
 
 Montagem: `design/instagram-nao-e-site.html`, motor `html` (`node scripts/marketing-os.mjs slides`).
