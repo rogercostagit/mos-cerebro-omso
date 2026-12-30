@@ -50,3 +50,4 @@ Passos 5 e 10.
 - 2026-12-24 · Roger (visual) · Alternar fundo branco e roxo da marca entre os slides; slides animados (linha que se desenha, objeto que se mexe); capa com título grande, mas sem tomar o slide (~96 px em 4 linhas); objeto precisa ser entendido de cara (verificação = selo com check).
 - 2026-12-24 · Roger (título de capa) · Título grande chamativo, já com número e promessa ("3 dicas para sua empresa aparecer no Google Maps"); regra completa em [[tom-de-voz]], "Títulos de capa".
 - 2026-12-29 · Roger · O anúncio de R$ 97 para grupos do Facebook é um carrossel completo com vários slides.
+- 2026-12-29 · Roger · Nas listas de benefícios, iniciar cada item com maiúscula e não colocar vírgula no fim. Manter a identidade dos modelos anteriores, em especial o branco com vidro de WhatsApp e Google Maps neste anúncio.

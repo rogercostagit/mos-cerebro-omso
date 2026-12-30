@@ -3,7 +3,7 @@ tipo: carrossel
 status: aguardando-aprovacao
 baseado_em: []
 motor: figcraft
-estilo: padrao-08
+estilo: branco com vidro
 formato: estatico
 slides_video: []
 palavra_chave:
@@ -17,14 +17,15 @@ legenda: "Você já tem fotos do seu trabalho no celular? Elas podem virar a vit
 | 2 | Contato | Quanto custa? Onde fica? Como agendo? Reúna seus serviços, endereço e WhatsApp em um só link. |
 | 3 | Modelo | Você escolhe o modelo. A gente monta o site com suas fotos, seus textos e sua marca. |
 | 4 | Painel | Mudou o horário de atendimento? Você mesmo atualiza pelo painel. Também dá pra trocar fotos e publicar no blog. |
-| 5 | Assinatura | A gente mantém seu site no ar. Hospedagem, certificado de segurança e suporte já estão na mensalidade. Cancele quando quiser. |
+| 5 | Assinatura | O que está incluso nos R$ 97/mês? Hospedagem<br>Certificado de segurança<br>Blog<br>Sistema de agendamento<br>Caixa de e-mail<br>Suporte<br> Cancele quando quiser. |
 | 6 | Convite | Quer ver um modelo para o seu negócio? Me chama no privado e conta o que você faz. omeusite.online |
 
 ## Visual
-Vitrine em seis slides de 1080 × 1350, com telas reais de site e painel, alternância de branco e roxo, Albert Sans.
+Branco com vidro, como nos posts de WhatsApp e Google Maps, em seis slides de 1080 × 1350, com telas reais de site e painel, alternância de branco e roxo, Albert Sans.
 
 ## Legenda
 Você já tem fotos do seu trabalho no celular? Elas podem virar a vitrine do seu negócio na internet. O plano custa R$ 97 por mês, com taxa única de instalação de R$ 197. Me chama no privado e me conta o que você faz.
 
 ## Correções
-Roger pediu um carrossel completo para o Facebook.Texto aprovado por Roger. Seis PNGs estáticos em revisão. O painel mostra horários de demonstração.
+Roger pediu um carrossel completo para o Facebook. Texto aprovado por Roger. Seis PNGs estáticos em revisão. O painel mostra horários de demonstração.
+Revisão visual solicitada por Roger. Lista de seis itens no slide 5 e estilo branco com vidro nos seis slides.
