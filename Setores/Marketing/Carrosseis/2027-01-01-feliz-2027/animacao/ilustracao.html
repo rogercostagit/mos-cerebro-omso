@@ -1,0 +1,14 @@
+<!doctype html><meta charset="utf-8">
+<style>body{margin:0}canvas{display:block}</style>
+<canvas width="1080" height="900"></canvas>
+<script src="efeitos.js"></script>
+<script>
+const canvas=document.querySelector('canvas'), ctx=canvas.getContext('2d'), art=new Image()
+art.src='../imagens/ano-novo.png'
+function frame(t){
+ ctx.fillStyle='#fff';ctx.fillRect(0,0,1080,900)
+ ctx.drawImage(art,-100,-13,1280,960)
+ efeitos(ctx,t)
+}
+art.onload=()=>{if(!location.search){function play(ms){frame(ms/1000%6);requestAnimationFrame(play)}requestAnimationFrame(play)}}
+</script>

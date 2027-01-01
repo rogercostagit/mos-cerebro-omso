@@ -51,3 +51,4 @@ Passos 5 e 10.
 - 2026-12-24 · Roger (título de capa) · Título grande chamativo, já com número e promessa ("3 dicas para sua empresa aparecer no Google Maps"); regra completa em [[tom-de-voz]], "Títulos de capa".
 - 2026-12-29 · Roger · O anúncio de R$ 97 para grupos do Facebook é um carrossel completo com vários slides.
 - 2026-12-29 · Roger · Nas listas de benefícios, iniciar cada item com maiúscula e não colocar vírgula no fim. Manter a identidade dos modelos anteriores, em especial o branco com vidro de WhatsApp e Google Maps neste anúncio.
+- 2027-01-01 · Roger · Para a capa de Ano Novo no estilo do Natal, gerar primeiro a ilustração no Nano Banana pelo Gemini no Chrome e depois montar a peça única animada no Criador de Carrossel.
