@@ -11,11 +11,12 @@ with sync_playwright() as p:
     pipe=subprocess.Popen(['ffmpeg','-loglevel','error','-y','-f','image2pipe','-framerate','30','-i','-','-map_metadata','-1','-c:v','libx264','-crf','15','-preset','fast','-pix_fmt','yuv420p','-movflags','+faststart',dest+'.mp4'],stdin=subprocess.PIPE)
     for i in range(180):
         data=base64.b64decode(page.evaluate('t=>{frame(t);return canvas.toDataURL().split(",")[1]}',i/30))
-        if i==0:
+        if i==179:
             Path(dest+'.png').write_bytes(data)
             clean(dest+'.png')
         pipe.stdin.write(data)
     pipe.stdin.close()
     assert pipe.wait()==0
     browser.close()
+
 
